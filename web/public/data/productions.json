@@ -1,6 +1,64 @@
 {
-  "genereLe": "2026-11-28T11:14:49.842Z",
+  "genereLe": "2026-11-28T19:26:29.928Z",
   "productions": [
+    {
+      "id": "ec3780d22b16",
+      "titre": "Daisy's Life",
+      "format": "long-metrage",
+      "technique": "inconnue",
+      "producteurs": [
+        "Sachiko Tanaka Animation"
+      ],
+      "studiosFabrication": [],
+      "paysCoproducteurs": [],
+      "paysDecors": null,
+      "diffuseur": null,
+      "realisateur": null,
+      "statut": "inconnu",
+      "dateDemarrage": null,
+      "villeFabrication": null,
+      "contactRecrutement": null,
+      "extrait": "Voici le premier extrait de \"Daisy's Life\", le nouveau long métrage de Masaaki Yuasa, et la première production de son nouveau stu... [English] : First look at new Masaaki Yuasa's feature film \"Daisy's Life\", based on the novel by Banana Yoshimoto & Yoshitomo Nara. Script : Sachiko Tanaka Animation director : Shotaro Imai Character design : Izumi Murakami Art director : Tomotaka Kubo Visual devel…",
+      "image": "https://www.catsuka.com/interf/vignettes_news/big/daisyslife_preview.jpg",
+      "premiereVue": "2026-11-27T15:57:23.617Z",
+      "misEnAvant": false,
+      "bonMomentDecor": false,
+      "sources": [
+        {
+          "sourceId": "catsuka",
+          "url": "https://www.catsuka.com/news/2026-11-27/daisy-s-life-premier-extrait-du-nouveau-film-de-masaaki-yuasa",
+          "vuLe": "2026-11-28T19:26:29.928Z"
+        }
+      ]
+    },
+    {
+      "id": "6d28048c484b",
+      "titre": "Wildwood",
+      "format": "long-metrage",
+      "technique": "hybride",
+      "producteurs": [],
+      "studiosFabrication": [],
+      "paysCoproducteurs": [],
+      "paysDecors": null,
+      "diffuseur": null,
+      "realisateur": null,
+      "statut": "inconnu",
+      "dateDemarrage": null,
+      "villeFabrication": null,
+      "contactRecrutement": null,
+      "extrait": "Juste pour le plaisir de partager une étape de travail assez spécifique (et peu relayée) sur le nouveau long métrage d'animation s... [English] : Digisculpt Designs by Valentin Lucas on \"Wildwood\". Mission: Draw the expressions in 3 angles to be sure the 2D design translate well as it passes to the 3D, then printing. Based on original designs by Thibault Leclercq & sculpt by Michael Defeo.",
+      "image": "https://www.catsuka.com/interf/vignettes_news/big/wildwood_digisculptdesigns_valentinlucas.jpg",
+      "premiereVue": "2026-11-27T15:57:23.617Z",
+      "misEnAvant": false,
+      "bonMomentDecor": false,
+      "sources": [
+        {
+          "sourceId": "catsuka",
+          "url": "https://www.catsuka.com/news/2026-11-26/digisculpt-designs-de-valentin-lucas-sur-wildwood",
+          "vuLe": "2026-11-28T19:26:29.928Z"
+        }
+      ]
+    },
     {
       "id": "47ec066c4ecd",
       "titre": "Green Gold Animation’s ‘Khel Khel Mein’ to premiere on Doordarshan National on 29 November",
@@ -32,64 +90,6 @@
       ]
     },
     {
-      "id": "ec3780d22b16",
-      "titre": "Daisy's Life",
-      "format": "long-metrage",
-      "technique": "inconnue",
-      "producteurs": [
-        "Sachiko Tanaka Animation"
-      ],
-      "studiosFabrication": [],
-      "paysCoproducteurs": [],
-      "paysDecors": null,
-      "diffuseur": null,
-      "realisateur": null,
-      "statut": "inconnu",
-      "dateDemarrage": null,
-      "villeFabrication": null,
-      "contactRecrutement": null,
-      "extrait": "Voici le premier extrait de \"Daisy's Life\", le nouveau long métrage de Masaaki Yuasa, et la première production de son nouveau stu... [English] : First look at new Masaaki Yuasa's feature film \"Daisy's Life\", based on the novel by Banana Yoshimoto & Yoshitomo Nara. Script : Sachiko Tanaka Animation director : Shotaro Imai Character design : Izumi Murakami Art director : Tomotaka Kubo Visual devel…",
-      "image": "https://www.catsuka.com/interf/vignettes_news/big/daisyslife_preview.jpg",
-      "premiereVue": "2026-11-27T15:57:23.617Z",
-      "misEnAvant": false,
-      "bonMomentDecor": false,
-      "sources": [
-        {
-          "sourceId": "catsuka",
-          "url": "https://www.catsuka.com/news/2026-11-27/daisy-s-life-premier-extrait-du-nouveau-film-de-masaaki-yuasa",
-          "vuLe": "2026-11-28T11:14:49.842Z"
-        }
-      ]
-    },
-    {
-      "id": "6d28048c484b",
-      "titre": "Wildwood",
-      "format": "long-metrage",
-      "technique": "hybride",
-      "producteurs": [],
-      "studiosFabrication": [],
-      "paysCoproducteurs": [],
-      "paysDecors": null,
-      "diffuseur": null,
-      "realisateur": null,
-      "statut": "inconnu",
-      "dateDemarrage": null,
-      "villeFabrication": null,
-      "contactRecrutement": null,
-      "extrait": "Juste pour le plaisir de partager une étape de travail assez spécifique (et peu relayée) sur le nouveau long métrage d'animation s... [English] : Digisculpt Designs by Valentin Lucas on \"Wildwood\". Mission: Draw the expressions in 3 angles to be sure the 2D design translate well as it passes to the 3D, then printing. Based on original designs by Thibault Leclercq & sculpt by Michael Defeo.",
-      "image": "https://www.catsuka.com/interf/vignettes_news/big/wildwood_digisculptdesigns_valentinlucas.jpg",
-      "premiereVue": "2026-11-27T15:57:23.617Z",
-      "misEnAvant": false,
-      "bonMomentDecor": false,
-      "sources": [
-        {
-          "sourceId": "catsuka",
-          "url": "https://www.catsuka.com/news/2026-11-26/digisculpt-designs-de-valentin-lucas-sur-wildwood",
-          "vuLe": "2026-11-28T11:14:49.842Z"
-        }
-      ]
-    },
-    {
       "id": "cbce1d44acd3",
       "titre": "Le Loup",
       "format": "long-metrage",
@@ -115,7 +115,7 @@
         {
           "sourceId": "productions-connues",
           "url": "https://www.cnc.fr/professionnels/aides-et-financements/resultats-commissions/aide-aux-techniques-danimation--resultats-de-la-commission-en-2026_2585167",
-          "vuLe": "2026-11-28T11:14:49.842Z"
+          "vuLe": "2026-11-28T19:26:29.928Z"
         },
         {
           "sourceId": "xilam-actus",
@@ -155,7 +155,7 @@
         {
           "sourceId": "productions-connues",
           "url": "https://www.cnc.fr/professionnels/aides-et-financements/resultats-commissions/aide-aux-techniques-danimation--resultats-de-la-commission-en-2026_2585167",
-          "vuLe": "2026-11-28T11:14:49.842Z"
+          "vuLe": "2026-11-28T19:26:29.928Z"
         },
         {
           "sourceId": "cnc-animation-2026",
@@ -190,7 +190,7 @@
         {
           "sourceId": "productions-connues",
           "url": "https://www.cnc.fr/professionnels/aides-et-financements/resultats-commissions/aide-aux-techniques-danimation--resultats-de-la-commission-en-2026_2585167",
-          "vuLe": "2026-11-28T11:14:49.842Z"
+          "vuLe": "2026-11-28T19:26:29.928Z"
         },
         {
           "sourceId": "cnc-animation-2026",
@@ -225,12 +225,12 @@
         {
           "sourceId": "productions-connues",
           "url": "https://xilam.com/2025/10/02/xilam-annonce-la-mise-en-production-de-chickies/",
-          "vuLe": "2026-11-28T11:14:49.842Z"
+          "vuLe": "2026-11-28T19:26:29.928Z"
         },
         {
           "sourceId": "productions-connues",
           "url": "https://xilam.com/media/chickies/",
-          "vuLe": "2026-11-28T11:14:49.842Z"
+          "vuLe": "2026-11-28T19:26:29.928Z"
         }
       ]
     },
@@ -260,7 +260,7 @@
         {
           "sourceId": "productions-connues",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxISVNPWUZYYlVOZUU5UjBOUjhZVEM2Y1ZDaVgzdFd5U3huM3dQVDI0eVFhbHpBUTZzSk0tUWZUa2JYR3B4V2dBa0tZQVcyNm80enhYZm90cFE5MUxwQURKUkNjUDJudnB4Q01PYjAzbkJkRm5faTJiNTZzOERwSzREN1RzODJfeUlPd1ZmWG9R?oc=5",
-          "vuLe": "2026-11-28T11:14:49.842Z"
+          "vuLe": "2026-11-28T19:26:29.928Z"
         }
       ]
     },
@@ -290,7 +290,7 @@
         {
           "sourceId": "productions-connues",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORi1wXzItRWNKOXh1amdnQy12Z1BHaWgzZmJXQTRjRDlIY0U1cWlVT2RMQlE2LXFVcHZCbjRZRk9mbmdiUGV5Qm9Tc1oxUVQ3T0hrNTZ3a1BpY0NmdmFBZDByLUtJU1BGRzRoRWs5SHRldWdDTkdNQmJfT1QxNnczSngxbnhpRDFHeDVwY01qbXdyVk40TnVJdl9CU2RlZHZBWWpqMlptVkVmbmc?oc=5",
-          "vuLe": "2026-11-28T11:14:49.842Z"
+          "vuLe": "2026-11-28T19:26:29.928Z"
         }
       ]
     },
@@ -320,7 +320,7 @@
         {
           "sourceId": "productions-connues",
           "url": "https://www.ellipseanimation.com/careers/",
-          "vuLe": "2026-11-28T11:14:49.842Z"
+          "vuLe": "2026-11-28T19:26:29.928Z"
         }
       ]
     },
@@ -350,7 +350,7 @@
         {
           "sourceId": "catsuka",
           "url": "https://www.catsuka.com/news/2026-11-23/fireborn-le-comics-adapte-en-serie-d-animation-par-titmouse",
-          "vuLe": "2026-11-28T11:14:49.842Z"
+          "vuLe": "2026-11-28T19:26:29.928Z"
         }
       ]
     },
