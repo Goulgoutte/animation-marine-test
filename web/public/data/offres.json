@@ -1,9 +1,226 @@
 {
-  "genereLe": "2026-12-02T00:53:43.498Z",
+  "genereLe": "2026-12-03T01:27:01.302Z",
   "offres": [
     {
-      "id": "c8350f0d3171",
-      "titre": "STUDIO WATCH 93 OPEN ROLES 22 NEW THIS WEEK NEWEST: SENIOR GAME ANIMATOR",
+      "id": "c9c356232f39",
+      "titre": "STUDIO WATCH 92 OPEN ROLES 23 NEW THIS WEEK NEWEST: 2D CHARACTER ANIMATOR",
+      "studio": null,
+      "production": null,
+      "lieu": null,
+      "pays": null,
+      "categorie": "autre",
+      "technique": "2D",
+      "modeTravail": "inconnu",
+      "residenceExigee": null,
+      "contrat": "inconnu",
+      "niveau": "inconnu",
+      "langue": "inconnue",
+      "dansPerimetre": true,
+      "aVerifier": true,
+      "dateDebut": null,
+      "dateLimite": null,
+      "datePublication": null,
+      "premiereVue": "2026-12-03T01:27:01.302Z",
+      "extrait": "",
+      "image": null,
+      "probablementExpiree": false,
+      "sources": [
+        {
+          "sourceId": "animworks-studiowatch",
+          "url": "https://anim.works/studiowatch/",
+          "vuLe": "2026-12-03T01:27:01.302Z"
+        }
+      ]
+    },
+    {
+      "id": "d803aa0d60e6",
+      "titre": "Cinematics Director New Epic Games · posted 1 week ago 0",
+      "studio": null,
+      "production": null,
+      "lieu": null,
+      "pays": null,
+      "categorie": "autre",
+      "technique": "inconnue",
+      "modeTravail": "inconnu",
+      "residenceExigee": null,
+      "contrat": "inconnu",
+      "niveau": "inconnu",
+      "langue": "inconnue",
+      "dansPerimetre": true,
+      "aVerifier": true,
+      "dateDebut": null,
+      "dateLimite": null,
+      "datePublication": null,
+      "premiereVue": "2026-12-03T01:27:01.302Z",
+      "extrait": "",
+      "image": "https://anim.works/wp-content/uploads/aw-studio-logos/epic-games.svg",
+      "probablementExpiree": false,
+      "sources": [
+        {
+          "sourceId": "animworks-studiowatch",
+          "url": "https://anim.works/studiowatch/epic-games/cinematics-director/",
+          "vuLe": "2026-12-03T01:27:01.302Z"
+        }
+      ]
+    },
+    {
+      "id": "088aba3a33c4",
+      "titre": "Lead Technical Animator New Epic Games · posted 1 week ago 0",
+      "studio": null,
+      "production": null,
+      "lieu": null,
+      "pays": null,
+      "categorie": "autre",
+      "technique": "inconnue",
+      "modeTravail": "inconnu",
+      "residenceExigee": null,
+      "contrat": "inconnu",
+      "niveau": "lead",
+      "langue": "inconnue",
+      "dansPerimetre": true,
+      "aVerifier": true,
+      "dateDebut": null,
+      "dateLimite": null,
+      "datePublication": null,
+      "premiereVue": "2026-12-03T01:27:01.302Z",
+      "extrait": "",
+      "image": "https://anim.works/wp-content/uploads/aw-studio-logos/epic-games.svg",
+      "probablementExpiree": false,
+      "sources": [
+        {
+          "sourceId": "animworks-studiowatch",
+          "url": "https://anim.works/studiowatch/epic-games/lead-technical-animator/",
+          "vuLe": "2026-12-03T01:27:01.302Z"
+        }
+      ]
+    },
+    {
+      "id": "67faa2130155",
+      "titre": "Principal Animator New Epic Games · posted 1 week ago 1",
+      "studio": null,
+      "production": null,
+      "lieu": null,
+      "pays": null,
+      "categorie": "autre",
+      "technique": "inconnue",
+      "modeTravail": "inconnu",
+      "residenceExigee": null,
+      "contrat": "inconnu",
+      "niveau": "inconnu",
+      "langue": "inconnue",
+      "dansPerimetre": true,
+      "aVerifier": true,
+      "dateDebut": null,
+      "dateLimite": null,
+      "datePublication": null,
+      "premiereVue": "2026-12-03T01:27:01.302Z",
+      "extrait": "",
+      "image": "https://anim.works/wp-content/uploads/aw-studio-logos/epic-games.svg",
+      "probablementExpiree": false,
+      "sources": [
+        {
+          "sourceId": "animworks-studiowatch",
+          "url": "https://anim.works/studiowatch/epic-games/principal-animator/",
+          "vuLe": "2026-12-03T01:27:01.302Z"
+        }
+      ]
+    },
+    {
+      "id": "2c6b2e280d7b",
+      "titre": "Technical Designer in Animation New Epic Games · posted 1 week ago 0",
+      "studio": null,
+      "production": null,
+      "lieu": null,
+      "pays": null,
+      "categorie": "autre",
+      "technique": "inconnue",
+      "modeTravail": "inconnu",
+      "residenceExigee": null,
+      "contrat": "inconnu",
+      "niveau": "inconnu",
+      "langue": "inconnue",
+      "dansPerimetre": true,
+      "aVerifier": true,
+      "dateDebut": null,
+      "dateLimite": null,
+      "datePublication": null,
+      "premiereVue": "2026-12-03T01:27:01.302Z",
+      "extrait": "",
+      "image": "https://anim.works/wp-content/uploads/aw-studio-logos/epic-games.svg",
+      "probablementExpiree": false,
+      "sources": [
+        {
+          "sourceId": "animworks-studiowatch",
+          "url": "https://anim.works/studiowatch/epic-games/technical-designer-in-animation/",
+          "vuLe": "2026-12-03T01:27:01.302Z"
+        }
+      ]
+    },
+    {
+      "id": "7d86737f20c6",
+      "titre": "AF Animator New Arc Forge · posted 6 days ago 5",
+      "studio": null,
+      "production": null,
+      "lieu": null,
+      "pays": null,
+      "categorie": "autre",
+      "technique": "inconnue",
+      "modeTravail": "inconnu",
+      "residenceExigee": null,
+      "contrat": "inconnu",
+      "niveau": "inconnu",
+      "langue": "inconnue",
+      "dansPerimetre": true,
+      "aVerifier": true,
+      "dateDebut": null,
+      "dateLimite": null,
+      "datePublication": null,
+      "premiereVue": "2026-12-03T01:27:01.302Z",
+      "extrait": "",
+      "image": "https://anim.works/wp-content/uploads/2026/10/studiowatch-og-v1.png",
+      "probablementExpiree": false,
+      "sources": [
+        {
+          "sourceId": "animworks-studiowatch",
+          "url": "https://anim.works/studiowatch/arc-forge/animator/",
+          "vuLe": "2026-12-03T01:27:01.302Z"
+        }
+      ]
+    },
+    {
+      "id": "29cb20cd74c5",
+      "titre": "Lead Animation Technical Artist New NetEase Games · posted 6 days ago 0",
+      "studio": null,
+      "production": null,
+      "lieu": null,
+      "pays": null,
+      "categorie": "autre",
+      "technique": "inconnue",
+      "modeTravail": "inconnu",
+      "residenceExigee": null,
+      "contrat": "inconnu",
+      "niveau": "lead",
+      "langue": "inconnue",
+      "dansPerimetre": true,
+      "aVerifier": true,
+      "dateDebut": null,
+      "dateLimite": null,
+      "datePublication": null,
+      "premiereVue": "2026-12-03T01:27:01.302Z",
+      "extrait": "",
+      "image": "https://anim.works/wp-content/uploads/aw-studio-logos/netease-games.png",
+      "probablementExpiree": false,
+      "sources": [
+        {
+          "sourceId": "animworks-studiowatch",
+          "url": "https://anim.works/studiowatch/netease-games/lead-animation-technical-artist/",
+          "vuLe": "2026-12-03T01:27:01.302Z"
+        }
+      ]
+    },
+    {
+      "id": "b29dde16701a",
+      "titre": "Principal / Senior Animator - 3C/Gameplay New NetEase Games · posted 6 days ago 1",
       "studio": null,
       "production": null,
       "lieu": null,
@@ -20,15 +237,449 @@
       "dateDebut": null,
       "dateLimite": null,
       "datePublication": null,
-      "premiereVue": "2026-12-02T00:53:43.498Z",
+      "premiereVue": "2026-12-03T01:27:01.302Z",
       "extrait": "",
-      "image": null,
+      "image": "https://anim.works/wp-content/uploads/aw-studio-logos/netease-games.png",
       "probablementExpiree": false,
       "sources": [
         {
           "sourceId": "animworks-studiowatch",
-          "url": "https://anim.works/studiowatch/",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "url": "https://anim.works/studiowatch/netease-games/principal-senior-animator-3c-gameplay/",
+          "vuLe": "2026-12-03T01:27:01.302Z"
+        }
+      ]
+    },
+    {
+      "id": "002461eedd94",
+      "titre": "GMO Animator Game Mode One 4",
+      "studio": null,
+      "production": null,
+      "lieu": null,
+      "pays": null,
+      "categorie": "autre",
+      "technique": "inconnue",
+      "modeTravail": "inconnu",
+      "residenceExigee": null,
+      "contrat": "inconnu",
+      "niveau": "inconnu",
+      "langue": "inconnue",
+      "dansPerimetre": true,
+      "aVerifier": true,
+      "dateDebut": null,
+      "dateLimite": null,
+      "datePublication": null,
+      "premiereVue": "2026-12-03T01:27:01.302Z",
+      "extrait": "",
+      "image": "https://anim.works/wp-content/uploads/2026/10/studiowatch-og-v1.png",
+      "probablementExpiree": false,
+      "sources": [
+        {
+          "sourceId": "animworks-studiowatch",
+          "url": "https://anim.works/studiowatch/game-mode-one/animator/",
+          "vuLe": "2026-12-03T01:27:01.302Z"
+        }
+      ]
+    },
+    {
+      "id": "d91a731b4bfb",
+      "titre": "Cinematic Designer (contract) New CD Projekt Red · posted 1 week ago 0",
+      "studio": null,
+      "production": null,
+      "lieu": null,
+      "pays": null,
+      "categorie": "autre",
+      "technique": "inconnue",
+      "modeTravail": "inconnu",
+      "residenceExigee": null,
+      "contrat": "inconnu",
+      "niveau": "inconnu",
+      "langue": "inconnue",
+      "dansPerimetre": true,
+      "aVerifier": true,
+      "dateDebut": null,
+      "dateLimite": null,
+      "datePublication": null,
+      "premiereVue": "2026-12-03T01:27:01.302Z",
+      "extrait": "",
+      "image": "https://anim.works/wp-content/uploads/aw-studio-logos/cd-projekt-red.png",
+      "probablementExpiree": false,
+      "sources": [
+        {
+          "sourceId": "animworks-studiowatch",
+          "url": "https://anim.works/studiowatch/cd-projekt-red/cinematic-designer-contract/",
+          "vuLe": "2026-12-03T01:27:01.302Z"
+        }
+      ]
+    },
+    {
+      "id": "0402f691b348",
+      "titre": "NMG 2D Character Animator New Nacho Media Games · posted 24 hours ago 0",
+      "studio": null,
+      "production": null,
+      "lieu": null,
+      "pays": null,
+      "categorie": "autre",
+      "technique": "2D",
+      "modeTravail": "inconnu",
+      "residenceExigee": null,
+      "contrat": "inconnu",
+      "niveau": "inconnu",
+      "langue": "inconnue",
+      "dansPerimetre": true,
+      "aVerifier": true,
+      "dateDebut": null,
+      "dateLimite": null,
+      "datePublication": null,
+      "premiereVue": "2026-12-03T01:27:01.302Z",
+      "extrait": "",
+      "image": "https://anim.works/wp-content/uploads/2026/10/studiowatch-og-v1.png",
+      "probablementExpiree": false,
+      "sources": [
+        {
+          "sourceId": "animworks-studiowatch",
+          "url": "https://anim.works/studiowatch/nacho-media-games/2d-character-animator/",
+          "vuLe": "2026-12-03T01:27:01.302Z"
+        }
+      ]
+    },
+    {
+      "id": "5abd81c51f4a",
+      "titre": "Character Performance Animator New NetEase Games · posted 6 days ago 17",
+      "studio": null,
+      "production": null,
+      "lieu": null,
+      "pays": null,
+      "categorie": "autre",
+      "technique": "inconnue",
+      "modeTravail": "inconnu",
+      "residenceExigee": null,
+      "contrat": "inconnu",
+      "niveau": "inconnu",
+      "langue": "inconnue",
+      "dansPerimetre": true,
+      "aVerifier": true,
+      "dateDebut": null,
+      "dateLimite": null,
+      "datePublication": null,
+      "premiereVue": "2026-12-03T01:27:01.302Z",
+      "extrait": "",
+      "image": "https://anim.works/wp-content/uploads/aw-studio-logos/netease-games.png",
+      "probablementExpiree": false,
+      "sources": [
+        {
+          "sourceId": "animworks-studiowatch",
+          "url": "https://anim.works/studiowatch/netease-games/character-performance-animator/",
+          "vuLe": "2026-12-03T01:27:01.302Z"
+        }
+      ]
+    },
+    {
+      "id": "5eecff0aad30",
+      "titre": "FPS 1P View Gameplay Animator New NetEase Games · posted 6 days ago 4",
+      "studio": null,
+      "production": null,
+      "lieu": null,
+      "pays": null,
+      "categorie": "autre",
+      "technique": "inconnue",
+      "modeTravail": "inconnu",
+      "residenceExigee": null,
+      "contrat": "inconnu",
+      "niveau": "inconnu",
+      "langue": "inconnue",
+      "dansPerimetre": true,
+      "aVerifier": true,
+      "dateDebut": null,
+      "dateLimite": null,
+      "datePublication": null,
+      "premiereVue": "2026-12-03T01:27:01.302Z",
+      "extrait": "",
+      "image": "https://anim.works/wp-content/uploads/aw-studio-logos/netease-games.png",
+      "probablementExpiree": false,
+      "sources": [
+        {
+          "sourceId": "animworks-studiowatch",
+          "url": "https://anim.works/studiowatch/netease-games/fps-1p-view-gameplay-animator/",
+          "vuLe": "2026-12-03T01:27:01.302Z"
+        }
+      ]
+    },
+    {
+      "id": "9ef9b21a21f2",
+      "titre": "FS Freemotion Studio hiring animation artists New Freemotion Studio · posted 6 days ago 0",
+      "studio": null,
+      "production": null,
+      "lieu": null,
+      "pays": null,
+      "categorie": "autre",
+      "technique": "inconnue",
+      "modeTravail": "inconnu",
+      "residenceExigee": null,
+      "contrat": "inconnu",
+      "niveau": "inconnu",
+      "langue": "inconnue",
+      "dansPerimetre": true,
+      "aVerifier": true,
+      "dateDebut": null,
+      "dateLimite": null,
+      "datePublication": null,
+      "premiereVue": "2026-12-03T01:27:01.302Z",
+      "extrait": "",
+      "image": "https://anim.works/wp-content/uploads/2026/10/studiowatch-og-v1.png",
+      "probablementExpiree": false,
+      "sources": [
+        {
+          "sourceId": "animworks-studiowatch",
+          "url": "https://anim.works/studiowatch/freemotion-studio/freemotion-studio-hiring-animation-artists/",
+          "vuLe": "2026-12-03T01:27:01.302Z"
+        }
+      ]
+    },
+    {
+      "id": "cd276d59c099",
+      "titre": "Senior/Lead Gameplay Animator - 3C & FPS New NetEase Games · posted 6 days ago 10",
+      "studio": null,
+      "production": null,
+      "lieu": null,
+      "pays": null,
+      "categorie": "autre",
+      "technique": "inconnue",
+      "modeTravail": "inconnu",
+      "residenceExigee": null,
+      "contrat": "inconnu",
+      "niveau": "lead",
+      "langue": "inconnue",
+      "dansPerimetre": true,
+      "aVerifier": true,
+      "dateDebut": null,
+      "dateLimite": null,
+      "datePublication": null,
+      "premiereVue": "2026-12-03T01:27:01.302Z",
+      "extrait": "",
+      "image": "https://anim.works/wp-content/uploads/aw-studio-logos/netease-games.png",
+      "probablementExpiree": false,
+      "sources": [
+        {
+          "sourceId": "animworks-studiowatch",
+          "url": "https://anim.works/studiowatch/netease-games/senior-lead-gameplay-animator-3c-fps/",
+          "vuLe": "2026-12-03T01:27:01.302Z"
+        }
+      ]
+    },
+    {
+      "id": "cf0e89905567",
+      "titre": "CMG 3D Character Artist & Animator Coffee Moth Games · posted 1 month ago 7",
+      "studio": null,
+      "production": null,
+      "lieu": null,
+      "pays": null,
+      "categorie": "autre",
+      "technique": "3D",
+      "modeTravail": "inconnu",
+      "residenceExigee": null,
+      "contrat": "inconnu",
+      "niveau": "inconnu",
+      "langue": "inconnue",
+      "dansPerimetre": false,
+      "aVerifier": true,
+      "dateDebut": null,
+      "dateLimite": null,
+      "datePublication": null,
+      "premiereVue": "2026-12-03T01:27:01.302Z",
+      "extrait": "",
+      "image": "https://anim.works/wp-content/uploads/2026/10/studiowatch-og-v1.png",
+      "probablementExpiree": false,
+      "sources": [
+        {
+          "sourceId": "animworks-studiowatch",
+          "url": "https://anim.works/studiowatch/coffee-moth-games/3d-character-artist-animator/",
+          "vuLe": "2026-12-03T01:27:01.302Z"
+        }
+      ]
+    },
+    {
+      "id": "7484f74ac281",
+      "titre": "Cinematic AnimatorHalf Mermaid · posted 2 Dec",
+      "studio": null,
+      "production": null,
+      "lieu": null,
+      "pays": null,
+      "categorie": "autre",
+      "technique": "inconnue",
+      "modeTravail": "inconnu",
+      "residenceExigee": null,
+      "contrat": "inconnu",
+      "niveau": "inconnu",
+      "langue": "inconnue",
+      "dansPerimetre": true,
+      "aVerifier": true,
+      "dateDebut": null,
+      "dateLimite": null,
+      "datePublication": null,
+      "premiereVue": "2026-12-03T01:27:01.302Z",
+      "extrait": "",
+      "image": "https://anim.works/wp-content/uploads/2026/10/studiowatch-og-v1.png",
+      "probablementExpiree": false,
+      "sources": [
+        {
+          "sourceId": "animworks-studiowatch",
+          "url": "https://anim.works/studiowatch/half-mermaid/cinematic-animator/",
+          "vuLe": "2026-12-03T01:27:01.302Z"
+        }
+      ]
+    },
+    {
+      "id": "b63746c38bc6",
+      "titre": "3D Animator - Marvel Strike ForceScopely · posted 1 Dec",
+      "studio": null,
+      "production": null,
+      "lieu": null,
+      "pays": null,
+      "categorie": "autre",
+      "technique": "3D",
+      "modeTravail": "inconnu",
+      "residenceExigee": null,
+      "contrat": "inconnu",
+      "niveau": "inconnu",
+      "langue": "inconnue",
+      "dansPerimetre": false,
+      "aVerifier": true,
+      "dateDebut": null,
+      "dateLimite": null,
+      "datePublication": null,
+      "premiereVue": "2026-12-03T01:27:01.302Z",
+      "extrait": "",
+      "image": "https://anim.works/wp-content/uploads/2026/10/studiowatch-og-v1.png",
+      "probablementExpiree": false,
+      "sources": [
+        {
+          "sourceId": "animworks-studiowatch",
+          "url": "https://anim.works/studiowatch/scopely/3d-animator-marvel-strike-force/",
+          "vuLe": "2026-12-03T01:27:01.302Z"
+        }
+      ]
+    },
+    {
+      "id": "813fdd068f41",
+      "titre": "Principal / Senior Animator New Posted 6 days ago",
+      "studio": null,
+      "production": null,
+      "lieu": null,
+      "pays": null,
+      "categorie": "autre",
+      "technique": "inconnue",
+      "modeTravail": "inconnu",
+      "residenceExigee": null,
+      "contrat": "inconnu",
+      "niveau": "senior",
+      "langue": "inconnue",
+      "dansPerimetre": true,
+      "aVerifier": true,
+      "dateDebut": null,
+      "dateLimite": null,
+      "datePublication": null,
+      "premiereVue": "2026-12-03T01:27:01.302Z",
+      "extrait": "",
+      "image": "https://anim.works/wp-content/uploads/2026/10/studiowatch-og-v1.png",
+      "probablementExpiree": false,
+      "sources": [
+        {
+          "sourceId": "animworks-studiowatch",
+          "url": "https://anim.works/studiowatch/netease-games/principal-senior-animator/",
+          "vuLe": "2026-12-03T01:27:01.302Z"
+        }
+      ]
+    },
+    {
+      "id": "4f1d19f2538e",
+      "titre": "New Posted 6 days ago Lead Animation Technical Artist NetEase Games Singapore - No reviews yet Pay to expect£55k to £80kinthe UK Games Character acting and performance Lead",
+      "studio": null,
+      "production": null,
+      "lieu": null,
+      "pays": null,
+      "categorie": "autre",
+      "technique": "inconnue",
+      "modeTravail": "inconnu",
+      "residenceExigee": null,
+      "contrat": "inconnu",
+      "niveau": "lead",
+      "langue": "en",
+      "dansPerimetre": true,
+      "aVerifier": true,
+      "dateDebut": null,
+      "dateLimite": null,
+      "datePublication": null,
+      "premiereVue": "2026-12-03T01:27:01.302Z",
+      "extrait": "",
+      "image": "https://anim.works/wp-content/uploads/aw-studio-logos/netease-games.png",
+      "probablementExpiree": false,
+      "sources": [
+        {
+          "sourceId": "animworks-studiowatch",
+          "url": "https://anim.works/studiowatch/netease-games/lead-animation-technical-artist-ae7628/",
+          "vuLe": "2026-12-03T01:27:01.302Z"
+        }
+      ]
+    },
+    {
+      "id": "7f35a4ede699",
+      "titre": "S New Jobs index Posted 7 days ago Intermediate Animator Shapefarm Musashino, Japan; Lower Hutt - No reviews yet Pay to expect£45k to £65kinthe UK Games Character acting and performance",
+      "studio": null,
+      "production": null,
+      "lieu": null,
+      "pays": null,
+      "categorie": "autre",
+      "technique": "inconnue",
+      "modeTravail": "inconnu",
+      "residenceExigee": null,
+      "contrat": "inconnu",
+      "niveau": "inconnu",
+      "langue": "en",
+      "dansPerimetre": true,
+      "aVerifier": true,
+      "dateDebut": null,
+      "dateLimite": null,
+      "datePublication": null,
+      "premiereVue": "2026-12-03T01:27:01.302Z",
+      "extrait": "",
+      "image": "https://anim.works/wp-content/uploads/2026/10/studiowatch-og-v1.png",
+      "probablementExpiree": false,
+      "sources": [
+        {
+          "sourceId": "animworks-studiowatch",
+          "url": "https://anim.works/studiowatch/shapefarm/intermediate-animator/",
+          "vuLe": "2026-12-03T01:27:01.302Z"
+        }
+      ]
+    },
+    {
+      "id": "427e46a85ff5",
+      "titre": "S New Jobs index Posted 7 days ago Senior Technical Animator Shapefarm Lower Hutt, New Zealand - No reviews yet Pay to expect£40k to £60kinthe UK Games Technical animation Senior",
+      "studio": null,
+      "production": null,
+      "lieu": null,
+      "pays": null,
+      "categorie": "autre",
+      "technique": "inconnue",
+      "modeTravail": "inconnu",
+      "residenceExigee": null,
+      "contrat": "inconnu",
+      "niveau": "senior",
+      "langue": "en",
+      "dansPerimetre": true,
+      "aVerifier": true,
+      "dateDebut": null,
+      "dateLimite": null,
+      "datePublication": null,
+      "premiereVue": "2026-12-03T01:27:01.302Z",
+      "extrait": "",
+      "image": "https://anim.works/wp-content/uploads/2026/10/studiowatch-og-v1.png",
+      "probablementExpiree": false,
+      "sources": [
+        {
+          "sourceId": "animworks-studiowatch",
+          "url": "https://anim.works/studiowatch/shapefarm/senior-technical-animator/",
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -59,6 +710,285 @@
         {
           "sourceId": "animworks-studiowatch",
           "url": "https://anim.works/studiowatch/sony-pictures-animation/motion-graphics-designer-and-animator-feature/",
+          "vuLe": "2026-12-03T01:27:01.302Z"
+        }
+      ]
+    },
+    {
+      "id": "cd6cb92699c2",
+      "titre": "DTA CG Animation Technical Director II - Disney Television Animation Disney Television Animation 0",
+      "studio": null,
+      "production": null,
+      "lieu": null,
+      "pays": null,
+      "categorie": "autre",
+      "technique": "3D",
+      "modeTravail": "inconnu",
+      "residenceExigee": null,
+      "contrat": "inconnu",
+      "niveau": "inconnu",
+      "langue": "inconnue",
+      "dansPerimetre": false,
+      "aVerifier": true,
+      "dateDebut": null,
+      "dateLimite": null,
+      "datePublication": null,
+      "premiereVue": "2026-12-02T00:53:43.498Z",
+      "extrait": "",
+      "image": "https://anim.works/wp-content/uploads/2026/10/studiowatch-og-v1.png",
+      "probablementExpiree": false,
+      "sources": [
+        {
+          "sourceId": "animworks-studiowatch",
+          "url": "https://anim.works/studiowatch/disney-television-animation/cg-animation-technical-director-ii-disney-television-animation/",
+          "vuLe": "2026-12-03T01:27:01.302Z"
+        }
+      ]
+    },
+    {
+      "id": "13ead842a641",
+      "titre": "<img src=\"https://anim.works/wp-content/uploads/aw-studio-logos/electronic-arts.png\" alt=\"\" loading=\"lazy\" width=\"28\" height=\"28\"> Senior Animator - EA SPORTS FC New Electronic Arts · posted 2 days a…",
+      "studio": null,
+      "production": null,
+      "lieu": null,
+      "pays": null,
+      "categorie": "autre",
+      "technique": "inconnue",
+      "modeTravail": "inconnu",
+      "residenceExigee": null,
+      "contrat": "inconnu",
+      "niveau": "senior",
+      "langue": "inconnue",
+      "dansPerimetre": true,
+      "aVerifier": true,
+      "dateDebut": null,
+      "dateLimite": null,
+      "datePublication": null,
+      "premiereVue": "2026-12-02T00:53:43.498Z",
+      "extrait": "",
+      "image": "https://anim.works/wp-content/uploads/2026/10/studiowatch-og-v1.png",
+      "probablementExpiree": false,
+      "sources": [
+        {
+          "sourceId": "animworks-studiowatch",
+          "url": "https://anim.works/studiowatch/electronic-arts/senior-animator-ea-sports-fc/",
+          "vuLe": "2026-12-03T01:27:01.302Z"
+        }
+      ]
+    },
+    {
+      "id": "005cdfb394c7",
+      "titre": "CJ Animator New Creepy Jar · posted 2 days ago 0",
+      "studio": null,
+      "production": null,
+      "lieu": null,
+      "pays": null,
+      "categorie": "autre",
+      "technique": "inconnue",
+      "modeTravail": "inconnu",
+      "residenceExigee": null,
+      "contrat": "inconnu",
+      "niveau": "inconnu",
+      "langue": "inconnue",
+      "dansPerimetre": true,
+      "aVerifier": true,
+      "dateDebut": null,
+      "dateLimite": null,
+      "datePublication": null,
+      "premiereVue": "2026-12-02T00:53:43.498Z",
+      "extrait": "",
+      "image": "https://anim.works/wp-content/uploads/2026/10/studiowatch-og-v1.png",
+      "probablementExpiree": false,
+      "sources": [
+        {
+          "sourceId": "animworks-studiowatch",
+          "url": "https://anim.works/studiowatch/creepy-jar/animator/",
+          "vuLe": "2026-12-03T01:27:01.302Z"
+        }
+      ]
+    },
+    {
+      "id": "4096e94bb8fb",
+      "titre": "Senior Technical Animator [Cinematics] New Ubisoft · posted 7 days ago 0",
+      "studio": null,
+      "production": null,
+      "lieu": null,
+      "pays": null,
+      "categorie": "autre",
+      "technique": "inconnue",
+      "modeTravail": "inconnu",
+      "residenceExigee": null,
+      "contrat": "inconnu",
+      "niveau": "senior",
+      "langue": "inconnue",
+      "dansPerimetre": true,
+      "aVerifier": true,
+      "dateDebut": null,
+      "dateLimite": null,
+      "datePublication": null,
+      "premiereVue": "2026-12-02T00:53:43.498Z",
+      "extrait": "",
+      "image": "https://anim.works/wp-content/uploads/aw-studio-logos/ubisoft.svg",
+      "probablementExpiree": false,
+      "sources": [
+        {
+          "sourceId": "animworks-studiowatch",
+          "url": "https://anim.works/studiowatch/ubisoft/senior-technical-animator-cinematics/",
+          "vuLe": "2026-12-03T01:27:01.302Z"
+        }
+      ]
+    },
+    {
+      "id": "5c14e52d0b12",
+      "titre": "Senior Technical Animator [Rainbow Six] New Ubisoft · posted 7 days ago 0",
+      "studio": null,
+      "production": null,
+      "lieu": null,
+      "pays": null,
+      "categorie": "autre",
+      "technique": "inconnue",
+      "modeTravail": "inconnu",
+      "residenceExigee": null,
+      "contrat": "inconnu",
+      "niveau": "senior",
+      "langue": "inconnue",
+      "dansPerimetre": true,
+      "aVerifier": true,
+      "dateDebut": null,
+      "dateLimite": null,
+      "datePublication": null,
+      "premiereVue": "2026-12-02T00:53:43.498Z",
+      "extrait": "",
+      "image": "https://anim.works/wp-content/uploads/aw-studio-logos/ubisoft.svg",
+      "probablementExpiree": false,
+      "sources": [
+        {
+          "sourceId": "animworks-studiowatch",
+          "url": "https://anim.works/studiowatch/ubisoft/senior-technical-animator-rainbow-six/",
+          "vuLe": "2026-12-03T01:27:01.302Z"
+        }
+      ]
+    },
+    {
+      "id": "08435e4f8659",
+      "titre": "LW Senior Game Animator New Light & Wonder · posted 24 hours ago 0",
+      "studio": null,
+      "production": null,
+      "lieu": null,
+      "pays": null,
+      "categorie": "autre",
+      "technique": "inconnue",
+      "modeTravail": "inconnu",
+      "residenceExigee": null,
+      "contrat": "inconnu",
+      "niveau": "senior",
+      "langue": "inconnue",
+      "dansPerimetre": true,
+      "aVerifier": true,
+      "dateDebut": null,
+      "dateLimite": null,
+      "datePublication": null,
+      "premiereVue": "2026-12-02T00:53:43.498Z",
+      "extrait": "",
+      "image": "https://anim.works/wp-content/uploads/2026/10/studiowatch-og-v1.png",
+      "probablementExpiree": false,
+      "sources": [
+        {
+          "sourceId": "animworks-studiowatch",
+          "url": "https://anim.works/studiowatch/light-wonder/senior-game-animator/",
+          "vuLe": "2026-12-03T01:27:01.302Z"
+        }
+      ]
+    },
+    {
+      "id": "4dd53e1f67dc",
+      "titre": "CG Lead Animator New Companion Group · posted 6 days ago 3",
+      "studio": null,
+      "production": null,
+      "lieu": null,
+      "pays": null,
+      "categorie": "autre",
+      "technique": "3D",
+      "modeTravail": "inconnu",
+      "residenceExigee": null,
+      "contrat": "inconnu",
+      "niveau": "lead",
+      "langue": "inconnue",
+      "dansPerimetre": false,
+      "aVerifier": true,
+      "dateDebut": null,
+      "dateLimite": null,
+      "datePublication": null,
+      "premiereVue": "2026-12-02T00:53:43.498Z",
+      "extrait": "",
+      "image": "https://anim.works/wp-content/uploads/2026/10/studiowatch-og-v1.png",
+      "probablementExpiree": false,
+      "sources": [
+        {
+          "sourceId": "animworks-studiowatch",
+          "url": "https://anim.works/studiowatch/companion-group/lead-animator/",
+          "vuLe": "2026-12-03T01:27:01.302Z"
+        }
+      ]
+    },
+    {
+      "id": "ff7a68fb7a07",
+      "titre": "Chef·fe Layout (3D)(Lead Layout (3D))",
+      "studio": "Fabrique d'Images",
+      "production": null,
+      "lieu": "Luxembourg",
+      "pays": null,
+      "categorie": "autre",
+      "technique": "3D",
+      "modeTravail": "sur-place-ailleurs",
+      "residenceExigee": null,
+      "contrat": "inconnu",
+      "niveau": "lead",
+      "langue": "fr",
+      "dansPerimetre": false,
+      "aVerifier": false,
+      "dateDebut": null,
+      "dateLimite": null,
+      "datePublication": null,
+      "premiereVue": "2026-12-02T00:53:43.498Z",
+      "extrait": "Fabrique d'Images Mardi 1 décembre 2026 à 10:50Chef·fe Layout (3D)(Lead Layout (3D))3DLuxembourgPrésentielAutodesk - MayaNous recrutons pour notre studio luxembourgeois un(e) Artiste Lead Layout 3D (Maya)Job description complète et candidature ici : ✦✧✦✧✦✧✦✧Coordonnées de contact✦✧✦✧✦✧✦✧Coordonnées de contact",
+      "image": "https://cdn.jobotropo.com/cdn-cgi/image/fit=scale-down,width=250,format=auto,background=transparent/https://cdn.jobotropo.com/legacy/logos/643c559de90f2.jpg",
+      "probablementExpiree": false,
+      "sources": [
+        {
+          "sourceId": "jobotropo",
+          "url": "https://www.jobotropo.com/jobs#1745",
+          "vuLe": "2026-12-03T01:27:01.302Z"
+        }
+      ]
+    },
+    {
+      "id": "c8350f0d3171",
+      "titre": "STUDIO WATCH 93 OPEN ROLES 22 NEW THIS WEEK NEWEST: SENIOR GAME ANIMATOR",
+      "studio": null,
+      "production": null,
+      "lieu": null,
+      "pays": null,
+      "categorie": "autre",
+      "technique": "inconnue",
+      "modeTravail": "inconnu",
+      "residenceExigee": null,
+      "contrat": "inconnu",
+      "niveau": "senior",
+      "langue": "inconnue",
+      "dansPerimetre": true,
+      "aVerifier": true,
+      "dateDebut": null,
+      "dateLimite": null,
+      "datePublication": null,
+      "premiereVue": "2026-12-02T00:53:43.498Z",
+      "extrait": "",
+      "image": null,
+      "probablementExpiree": false,
+      "sources": [
+        {
+          "sourceId": "animworks-studiowatch",
+          "url": "https://anim.works/studiowatch/",
           "vuLe": "2026-12-02T00:53:43.498Z"
         }
       ]
@@ -188,68 +1118,6 @@
       ]
     },
     {
-      "id": "cd6cb92699c2",
-      "titre": "DTA CG Animation Technical Director II - Disney Television Animation Disney Television Animation 0",
-      "studio": null,
-      "production": null,
-      "lieu": null,
-      "pays": null,
-      "categorie": "autre",
-      "technique": "3D",
-      "modeTravail": "inconnu",
-      "residenceExigee": null,
-      "contrat": "inconnu",
-      "niveau": "inconnu",
-      "langue": "inconnue",
-      "dansPerimetre": false,
-      "aVerifier": true,
-      "dateDebut": null,
-      "dateLimite": null,
-      "datePublication": null,
-      "premiereVue": "2026-12-02T00:53:43.498Z",
-      "extrait": "",
-      "image": "https://anim.works/wp-content/uploads/2026/10/studiowatch-og-v1.png",
-      "probablementExpiree": false,
-      "sources": [
-        {
-          "sourceId": "animworks-studiowatch",
-          "url": "https://anim.works/studiowatch/disney-television-animation/cg-animation-technical-director-ii-disney-television-animation/",
-          "vuLe": "2026-12-02T00:53:43.498Z"
-        }
-      ]
-    },
-    {
-      "id": "13ead842a641",
-      "titre": "<img src=\"https://anim.works/wp-content/uploads/aw-studio-logos/electronic-arts.png\" alt=\"\" loading=\"lazy\" width=\"28\" height=\"28\"> Senior Animator - EA SPORTS FC New Electronic Arts · posted 2 days a…",
-      "studio": null,
-      "production": null,
-      "lieu": null,
-      "pays": null,
-      "categorie": "autre",
-      "technique": "inconnue",
-      "modeTravail": "inconnu",
-      "residenceExigee": null,
-      "contrat": "inconnu",
-      "niveau": "senior",
-      "langue": "inconnue",
-      "dansPerimetre": true,
-      "aVerifier": true,
-      "dateDebut": null,
-      "dateLimite": null,
-      "datePublication": null,
-      "premiereVue": "2026-12-02T00:53:43.498Z",
-      "extrait": "",
-      "image": "https://anim.works/wp-content/uploads/2026/10/studiowatch-og-v1.png",
-      "probablementExpiree": false,
-      "sources": [
-        {
-          "sourceId": "animworks-studiowatch",
-          "url": "https://anim.works/studiowatch/electronic-arts/senior-animator-ea-sports-fc/",
-          "vuLe": "2026-12-02T00:53:43.498Z"
-        }
-      ]
-    },
-    {
       "id": "28b82e599214",
       "titre": "AF Animator New Arc Forge · posted 5 days ago 4",
       "studio": null,
@@ -374,37 +1242,6 @@
       ]
     },
     {
-      "id": "005cdfb394c7",
-      "titre": "CJ Animator New Creepy Jar · posted 2 days ago 0",
-      "studio": null,
-      "production": null,
-      "lieu": null,
-      "pays": null,
-      "categorie": "autre",
-      "technique": "inconnue",
-      "modeTravail": "inconnu",
-      "residenceExigee": null,
-      "contrat": "inconnu",
-      "niveau": "inconnu",
-      "langue": "inconnue",
-      "dansPerimetre": true,
-      "aVerifier": true,
-      "dateDebut": null,
-      "dateLimite": null,
-      "datePublication": null,
-      "premiereVue": "2026-12-02T00:53:43.498Z",
-      "extrait": "",
-      "image": "https://anim.works/wp-content/uploads/2026/10/studiowatch-og-v1.png",
-      "probablementExpiree": false,
-      "sources": [
-        {
-          "sourceId": "animworks-studiowatch",
-          "url": "https://anim.works/studiowatch/creepy-jar/animator/",
-          "vuLe": "2026-12-02T00:53:43.498Z"
-        }
-      ]
-    },
-    {
       "id": "6cc67ada13f4",
       "titre": "Cinematic Designer (contract) New CD Projekt Red · posted 7 days ago 0",
       "studio": null,
@@ -436,68 +1273,6 @@
       ]
     },
     {
-      "id": "4096e94bb8fb",
-      "titre": "Senior Technical Animator [Cinematics] New Ubisoft · posted 7 days ago 0",
-      "studio": null,
-      "production": null,
-      "lieu": null,
-      "pays": null,
-      "categorie": "autre",
-      "technique": "inconnue",
-      "modeTravail": "inconnu",
-      "residenceExigee": null,
-      "contrat": "inconnu",
-      "niveau": "senior",
-      "langue": "inconnue",
-      "dansPerimetre": true,
-      "aVerifier": true,
-      "dateDebut": null,
-      "dateLimite": null,
-      "datePublication": null,
-      "premiereVue": "2026-12-02T00:53:43.498Z",
-      "extrait": "",
-      "image": "https://anim.works/wp-content/uploads/aw-studio-logos/ubisoft.svg",
-      "probablementExpiree": false,
-      "sources": [
-        {
-          "sourceId": "animworks-studiowatch",
-          "url": "https://anim.works/studiowatch/ubisoft/senior-technical-animator-cinematics/",
-          "vuLe": "2026-12-02T00:53:43.498Z"
-        }
-      ]
-    },
-    {
-      "id": "5c14e52d0b12",
-      "titre": "Senior Technical Animator [Rainbow Six] New Ubisoft · posted 7 days ago 0",
-      "studio": null,
-      "production": null,
-      "lieu": null,
-      "pays": null,
-      "categorie": "autre",
-      "technique": "inconnue",
-      "modeTravail": "inconnu",
-      "residenceExigee": null,
-      "contrat": "inconnu",
-      "niveau": "senior",
-      "langue": "inconnue",
-      "dansPerimetre": true,
-      "aVerifier": true,
-      "dateDebut": null,
-      "dateLimite": null,
-      "datePublication": null,
-      "premiereVue": "2026-12-02T00:53:43.498Z",
-      "extrait": "",
-      "image": "https://anim.works/wp-content/uploads/aw-studio-logos/ubisoft.svg",
-      "probablementExpiree": false,
-      "sources": [
-        {
-          "sourceId": "animworks-studiowatch",
-          "url": "https://anim.works/studiowatch/ubisoft/senior-technical-animator-rainbow-six/",
-          "vuLe": "2026-12-02T00:53:43.498Z"
-        }
-      ]
-    },
-    {
       "id": "97bd3749b889",
       "titre": "<img src=\"https://anim.works/wp-content/uploads/aw-studio-logos/aristocrat-gaming.svg\" alt=\"\" loading=\"lazy\" width=\"28\" height=\"28\"> Lead Animator New Aristocrat Gaming · posted 24 hours ago 0",
       "studio": null,
@@ -524,37 +1299,6 @@
         {
           "sourceId": "animworks-studiowatch",
           "url": "https://anim.works/studiowatch/aristocrat-gaming/lead-animator/",
-          "vuLe": "2026-12-02T00:53:43.498Z"
-        }
-      ]
-    },
-    {
-      "id": "08435e4f8659",
-      "titre": "LW Senior Game Animator New Light & Wonder · posted 24 hours ago 0",
-      "studio": null,
-      "production": null,
-      "lieu": null,
-      "pays": null,
-      "categorie": "autre",
-      "technique": "inconnue",
-      "modeTravail": "inconnu",
-      "residenceExigee": null,
-      "contrat": "inconnu",
-      "niveau": "senior",
-      "langue": "inconnue",
-      "dansPerimetre": true,
-      "aVerifier": true,
-      "dateDebut": null,
-      "dateLimite": null,
-      "datePublication": null,
-      "premiereVue": "2026-12-02T00:53:43.498Z",
-      "extrait": "",
-      "image": "https://anim.works/wp-content/uploads/2026/10/studiowatch-og-v1.png",
-      "probablementExpiree": false,
-      "sources": [
-        {
-          "sourceId": "animworks-studiowatch",
-          "url": "https://anim.works/studiowatch/light-wonder/senior-game-animator/",
           "vuLe": "2026-12-02T00:53:43.498Z"
         }
       ]
@@ -679,37 +1423,6 @@
         {
           "sourceId": "animworks-studiowatch",
           "url": "https://anim.works/studiowatch/netease-games/senior-lead-gameplay-animator-3c-fps/",
-          "vuLe": "2026-12-02T00:53:43.498Z"
-        }
-      ]
-    },
-    {
-      "id": "4dd53e1f67dc",
-      "titre": "CG Lead Animator New Companion Group · posted 6 days ago 3",
-      "studio": null,
-      "production": null,
-      "lieu": null,
-      "pays": null,
-      "categorie": "autre",
-      "technique": "3D",
-      "modeTravail": "inconnu",
-      "residenceExigee": null,
-      "contrat": "inconnu",
-      "niveau": "lead",
-      "langue": "inconnue",
-      "dansPerimetre": false,
-      "aVerifier": true,
-      "dateDebut": null,
-      "dateLimite": null,
-      "datePublication": null,
-      "premiereVue": "2026-12-02T00:53:43.498Z",
-      "extrait": "",
-      "image": "https://anim.works/wp-content/uploads/2026/10/studiowatch-og-v1.png",
-      "probablementExpiree": false,
-      "sources": [
-        {
-          "sourceId": "animworks-studiowatch",
-          "url": "https://anim.works/studiowatch/companion-group/lead-animator/",
           "vuLe": "2026-12-02T00:53:43.498Z"
         }
       ]
@@ -870,37 +1583,6 @@
       ]
     },
     {
-      "id": "ff7a68fb7a07",
-      "titre": "Chef·fe Layout (3D)(Lead Layout (3D))",
-      "studio": "Fabrique d'Images",
-      "production": null,
-      "lieu": "Luxembourg",
-      "pays": null,
-      "categorie": "autre",
-      "technique": "3D",
-      "modeTravail": "sur-place-ailleurs",
-      "residenceExigee": null,
-      "contrat": "inconnu",
-      "niveau": "lead",
-      "langue": "fr",
-      "dansPerimetre": false,
-      "aVerifier": false,
-      "dateDebut": null,
-      "dateLimite": null,
-      "datePublication": null,
-      "premiereVue": "2026-12-02T00:53:43.498Z",
-      "extrait": "Fabrique d'Images Mardi 1 décembre 2026 à 10:50✦✧✦✧✦✧✦✧NEWChef·fe Layout (3D)(Lead Layout (3D))3DLuxembourgPrésentielAutodesk - MayaNous recrutons pour notre studio luxembourgeois un(e) Artiste Lead Layout 3D (Maya)Job description complète et candidature ici : ✦✧✦✧✦✧✦✧Coordonnées de contact✦✧✦✧✦✧✦✧Coordonnées de contact",
-      "image": "https://cdn.jobotropo.com/cdn-cgi/image/fit=scale-down,width=250,format=auto,background=transparent/https://cdn.jobotropo.com/legacy/logos/643c559de90f2.jpg",
-      "probablementExpiree": false,
-      "sources": [
-        {
-          "sourceId": "jobotropo",
-          "url": "https://www.jobotropo.com/jobs#1745",
-          "vuLe": "2026-12-02T00:53:43.498Z"
-        }
-      ]
-    },
-    {
       "id": "361ce212bb24",
       "titre": "Designer·euse de Personnages(Character Designer)",
       "studio": "Miraculous Corp",
@@ -927,7 +1609,7 @@
         {
           "sourceId": "jobotropo",
           "url": "https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flnkd%2Ein%2FeDJTWsPm&urlhash=s0lh&mt=3UdsIGjJ8B8Oo83tNK4vhUMtI-CsUCeX9nZ55LcP1hSsvRFMVR_JCDekZaeheNCgtY_n1vngwNZATiw11EIMvzC0GxrJjchn92JpWu1y-5na0Oj7Q5VqE18nP2_W48EGI8tN423vpA1NnZh8TPIK-2Q&isSdui=true",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -1113,38 +1795,7 @@
         {
           "sourceId": "animworks-studiowatch",
           "url": "https://anim.works/studiowatch/uni-dreams/2d-animator/",
-          "vuLe": "2026-12-02T00:53:43.498Z"
-        }
-      ]
-    },
-    {
-      "id": "9d5552d3848b",
-      "titre": "CMG 3D Character Artist & Animator New Coffee Moth Games · posted 4 weeks ago 7",
-      "studio": null,
-      "production": null,
-      "lieu": null,
-      "pays": null,
-      "categorie": "autre",
-      "technique": "3D",
-      "modeTravail": "inconnu",
-      "residenceExigee": null,
-      "contrat": "inconnu",
-      "niveau": "inconnu",
-      "langue": "inconnue",
-      "dansPerimetre": false,
-      "aVerifier": true,
-      "dateDebut": null,
-      "dateLimite": null,
-      "datePublication": null,
-      "premiereVue": "2026-11-30T12:47:42.532Z",
-      "extrait": "",
-      "image": "https://anim.works/wp-content/uploads/2026/10/studiowatch-og-v1.png",
-      "probablementExpiree": false,
-      "sources": [
-        {
-          "sourceId": "animworks-studiowatch",
-          "url": "https://anim.works/studiowatch/coffee-moth-games/3d-character-artist-animator/",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -1175,7 +1826,7 @@
         {
           "sourceId": "animworks-studiowatch",
           "url": "https://anim.works/studiowatch/twinwingames/3d-animator-freelance/",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -1206,7 +1857,7 @@
         {
           "sourceId": "jobotropo",
           "url": "https://www.jobotropo.com/jobs#1743",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -1237,6 +1888,37 @@
         {
           "sourceId": "jobotropo",
           "url": "https://www.jobotropo.com/jobs#1742",
+          "vuLe": "2026-12-03T01:27:01.302Z"
+        }
+      ]
+    },
+    {
+      "id": "9d5552d3848b",
+      "titre": "CMG 3D Character Artist & Animator New Coffee Moth Games · posted 4 weeks ago 7",
+      "studio": null,
+      "production": null,
+      "lieu": null,
+      "pays": null,
+      "categorie": "autre",
+      "technique": "3D",
+      "modeTravail": "inconnu",
+      "residenceExigee": null,
+      "contrat": "inconnu",
+      "niveau": "inconnu",
+      "langue": "inconnue",
+      "dansPerimetre": false,
+      "aVerifier": true,
+      "dateDebut": null,
+      "dateLimite": null,
+      "datePublication": null,
+      "premiereVue": "2026-11-30T12:47:42.532Z",
+      "extrait": "",
+      "image": "https://anim.works/wp-content/uploads/2026/10/studiowatch-og-v1.png",
+      "probablementExpiree": false,
+      "sources": [
+        {
+          "sourceId": "animworks-studiowatch",
+          "url": "https://anim.works/studiowatch/coffee-moth-games/3d-character-artist-animator/",
           "vuLe": "2026-12-02T00:53:43.498Z"
         }
       ]
@@ -2198,7 +2880,7 @@
         {
           "sourceId": "animworks-studiowatch",
           "url": "https://anim.works/studiowatch/dreamworks-animation-nbcuniversal/lead-animator-gameplay/",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -2229,12 +2911,12 @@
         {
           "sourceId": "animworks-studiowatch",
           "url": "https://anim.works/studiowatch/dreamworks-animation-nbcuniversal/technical-animator-rigging-bce185/",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         },
         {
           "sourceId": "animworks-studiowatch",
           "url": "https://anim.works/studiowatch/dreamworks-animation-nbcuniversal/technical-animator-rigging/",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -2265,7 +2947,7 @@
         {
           "sourceId": "animworks-studiowatch",
           "url": "https://anim.works/studiowatch/rodeo-fx/animation-artist-senior/",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -3071,7 +3753,7 @@
         {
           "sourceId": "animworks-studiowatch",
           "url": "https://anim.works/studiowatch/grim-prophecy/senior-animator/",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -3133,7 +3815,7 @@
         {
           "sourceId": "animworks-studiowatch",
           "url": "https://anim.works/studiowatch/sony-pictures-imageworks/animator-899ad4/",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -3164,7 +3846,7 @@
         {
           "sourceId": "animworks-studiowatch",
           "url": "https://anim.works/studiowatch/sony-pictures-imageworks/experienced-animator-5c516d/",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -3195,7 +3877,7 @@
         {
           "sourceId": "animworks-studiowatch",
           "url": "https://anim.works/studiowatch/larian-studios/associate-lead-cinematic-artist/",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -3412,7 +4094,7 @@
         {
           "sourceId": "animworks-studiowatch",
           "url": "https://anim.works/studiowatch/framestore/animator/",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -3443,7 +4125,7 @@
         {
           "sourceId": "animworks-studiowatch",
           "url": "https://anim.works/studiowatch/topdeck-productions/experienced-2d-character-animator/",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -3474,7 +4156,7 @@
         {
           "sourceId": "animworks-studiowatch",
           "url": "https://anim.works/studiowatch/twinwingames/2d-animator-after-effects-freelance/",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -3505,7 +4187,7 @@
         {
           "sourceId": "animworks-studiowatch",
           "url": "https://anim.works/studiowatch/watt-studio/cutscene-animator/",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -3536,7 +4218,7 @@
         {
           "sourceId": "animworks-studiowatch",
           "url": "https://anim.works/studiowatch/flix-interactive/animation-director-kuala-lumpur/",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -4528,7 +5210,7 @@
         {
           "sourceId": "animworks-studiowatch",
           "url": "https://anim.works/studiowatch/gilgamesh-enterprises-inc/pixelart-animator/",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -4559,7 +5241,7 @@
         {
           "sourceId": "animworks-studiowatch",
           "url": "https://anim.works/studiowatch/super-spline-studios/experienced-3d-games-animator-permanent-uk/",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -4590,7 +5272,7 @@
         {
           "sourceId": "animworks-studiowatch",
           "url": "https://anim.works/studiowatch/super-spline-studios/experienced-gameplay-animator-3-month-freelance-contract/",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -4621,7 +5303,7 @@
         {
           "sourceId": "animworks-studiowatch",
           "url": "https://anim.works/studiowatch/super-spline-studios/junior-3d-games-animator-permanent-uk-only/",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -4652,7 +5334,7 @@
         {
           "sourceId": "animworks-studiowatch",
           "url": "https://anim.works/studiowatch/super-spline-studios/lead-3d-games-animator-permanent/",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -4683,7 +5365,7 @@
         {
           "sourceId": "animworks-studiowatch",
           "url": "https://anim.works/studiowatch/gameloft/3d-animator-middle-senior/",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -5117,7 +5799,7 @@
         {
           "sourceId": "animworks-studiowatch",
           "url": "https://anim.works/studiowatch/cd-projekt-red/senior-cinematic-designer/",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -5148,7 +5830,7 @@
         {
           "sourceId": "animworks-studiowatch",
           "url": "https://anim.works/studiowatch/half-mermaid-productions/senior-gameplay-animator/",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -5179,38 +5861,7 @@
         {
           "sourceId": "animworks-studiowatch",
           "url": "https://anim.works/studiowatch/half-mermaid/senior-gameplay-animator/",
-          "vuLe": "2026-12-02T00:53:43.498Z"
-        }
-      ]
-    },
-    {
-      "id": "d3fc4f7d048d",
-      "titre": "<img src=\"https://anim.works/wp-content/uploads/aw-studio-logos/gameloft.png\" alt=\"\" loading=\"lazy\" width=\"52\" height=\"52\"> New Posted 2 weeks ago 3D Gameplay Animator Gameloft Lviv, UA - No reviews …",
-      "studio": null,
-      "production": null,
-      "lieu": null,
-      "pays": null,
-      "categorie": "autre",
-      "technique": "3D",
-      "modeTravail": "inconnu",
-      "residenceExigee": null,
-      "contrat": "inconnu",
-      "niveau": "inconnu",
-      "langue": "inconnue",
-      "dansPerimetre": false,
-      "aVerifier": true,
-      "dateDebut": null,
-      "dateLimite": null,
-      "datePublication": null,
-      "premiereVue": "2026-11-27T15:57:23.617Z",
-      "extrait": "",
-      "image": "https://anim.works/wp-content/uploads/2026/10/studiowatch-og-v1.png",
-      "probablementExpiree": false,
-      "sources": [
-        {
-          "sourceId": "animworks-studiowatch",
-          "url": "https://anim.works/studiowatch/gameloft/3d-gameplay-animator/",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -5241,6 +5892,37 @@
         {
           "sourceId": "jobotropo",
           "url": "https://www.jobotropo.com/jobs#1741",
+          "vuLe": "2026-12-03T01:27:01.302Z"
+        }
+      ]
+    },
+    {
+      "id": "d3fc4f7d048d",
+      "titre": "<img src=\"https://anim.works/wp-content/uploads/aw-studio-logos/gameloft.png\" alt=\"\" loading=\"lazy\" width=\"52\" height=\"52\"> New Posted 2 weeks ago 3D Gameplay Animator Gameloft Lviv, UA - No reviews …",
+      "studio": null,
+      "production": null,
+      "lieu": null,
+      "pays": null,
+      "categorie": "autre",
+      "technique": "3D",
+      "modeTravail": "inconnu",
+      "residenceExigee": null,
+      "contrat": "inconnu",
+      "niveau": "inconnu",
+      "langue": "inconnue",
+      "dansPerimetre": false,
+      "aVerifier": true,
+      "dateDebut": null,
+      "dateLimite": null,
+      "datePublication": null,
+      "premiereVue": "2026-11-27T15:57:23.617Z",
+      "extrait": "",
+      "image": "https://anim.works/wp-content/uploads/2026/10/studiowatch-og-v1.png",
+      "probablementExpiree": false,
+      "sources": [
+        {
+          "sourceId": "animworks-studiowatch",
+          "url": "https://anim.works/studiowatch/gameloft/3d-gameplay-animator/",
           "vuLe": "2026-12-02T00:53:43.498Z"
         }
       ]
@@ -6109,7 +6791,7 @@
         {
           "sourceId": "animworks-studiowatch",
           "url": "https://anim.works/studiowatch/cd-projekt-red/senior-technical-animator-contract/",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -6357,7 +7039,7 @@
         {
           "sourceId": "animworks-studiowatch",
           "url": "https://anim.works/studiowatch/2k/senior-technical-animator/",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -6388,7 +7070,7 @@
         {
           "sourceId": "animworks-studiowatch",
           "url": "https://anim.works/studiowatch/respawn-entertainment/animator-apex-legends/",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -6419,7 +7101,7 @@
         {
           "sourceId": "animworks-studiowatch",
           "url": "https://anim.works/studiowatch/respawn-entertainment/senior-viewmodel-animator-apex-legends/",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -6450,7 +7132,7 @@
         {
           "sourceId": "jobotropo",
           "url": "https://www.jobotropo.com/jobs#1738",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -6481,7 +7163,7 @@
         {
           "sourceId": "jobotropo",
           "url": "https://www.jobotropo.com/jobs#1737",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -7194,7 +7876,7 @@
         {
           "sourceId": "animworks-studiowatch",
           "url": "https://anim.works/product/acting-for-animators-by-ed-hooks/",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -7225,7 +7907,7 @@
         {
           "sourceId": "animworks-studiowatch",
           "url": "https://anim.works/studiowatch/naughty-dog/senior-gameplay-animator-igc-gameplay-contingent/",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -7256,7 +7938,7 @@
         {
           "sourceId": "animworks-studiowatch",
           "url": "https://anim.works/studiowatch/fusefx/sr-rigger-td/",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -7287,7 +7969,7 @@
         {
           "sourceId": "animworks-studiowatch",
           "url": "https://anim.works/studiowatch/disney-television-animation/production-coordinator-disney-television-animation/",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -7318,7 +8000,7 @@
         {
           "sourceId": "animworks-studiowatch",
           "url": "https://anim.works/studiowatch/disney-television-animation/script-coordinator-disney-television-animation/",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -7349,7 +8031,7 @@
         {
           "sourceId": "animworks-studiowatch",
           "url": "https://anim.works/studiowatch/disney-television-animation/storyboard-revisionist-disney-television-animation/",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -7380,7 +8062,7 @@
         {
           "sourceId": "animworks-studiowatch",
           "url": "https://anim.works/studiowatch/2k/gameplay-animator/",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -7411,7 +8093,7 @@
         {
           "sourceId": "animworks-studiowatch",
           "url": "https://anim.works/studiowatch/dreamworks-animation-nbcuniversal/senior-animator-gameplay/",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -7442,7 +8124,7 @@
         {
           "sourceId": "animworks-studiowatch",
           "url": "https://anim.works/studiowatch/sony-pictures-imageworks/associee-directeurtrice-technique-en-animation-atd-animation/",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -7473,7 +8155,7 @@
         {
           "sourceId": "animworks-studiowatch",
           "url": "https://anim.works/studiowatch/dreamworks-animation-nbcuniversal/principal-animator-gameplay-conversations-scripted-events/",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -7504,7 +8186,7 @@
         {
           "sourceId": "animworks-studiowatch",
           "url": "https://anim.works/studiowatch/sony-pictures-imageworks/animator/",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -7535,7 +8217,7 @@
         {
           "sourceId": "animworks-studiowatch",
           "url": "https://anim.works/studiowatch/sony-pictures-imageworks/experienced-animator/",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -7566,7 +8248,7 @@
         {
           "sourceId": "animworks-studiowatch",
           "url": "https://anim.works/studiowatch/sony-pictures-imageworks/experienced-rigger/",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -7597,7 +8279,7 @@
         {
           "sourceId": "animworks-studiowatch",
           "url": "https://anim.works/studiowatch/sony-pictures-imageworks/rigger/",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -7628,7 +8310,7 @@
         {
           "sourceId": "animworks-studiowatch",
           "url": "https://anim.works/studiowatch/2k/principal-technical-animator/",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -7659,7 +8341,7 @@
         {
           "sourceId": "animworks-studiowatch",
           "url": "https://anim.works/studiowatch/dreamworks-animation-nbcuniversal/rigging-yard-supervisor-6-month-fixed-term-contract/",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -7690,7 +8372,7 @@
         {
           "sourceId": "animworks-studiowatch",
           "url": "https://anim.works/studiowatch/industrial-light-magic/sr-facial-animator/",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -7721,7 +8403,7 @@
         {
           "sourceId": "animworks-studiowatch",
           "url": "https://anim.works/studiowatch/riot-games/principal-animation-artist-unpublished-rd-product/",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -7752,7 +8434,7 @@
         {
           "sourceId": "animworks-studiowatch",
           "url": "https://anim.works/studiowatch/riot-games/senior-technical-artist-animation-unpublished-rd-product/",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -7783,7 +8465,7 @@
         {
           "sourceId": "animworks-studiowatch",
           "url": "https://anim.works/studiowatch/seedbound/3d-creature-modeler-animator-blender/",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -7814,7 +8496,7 @@
         {
           "sourceId": "animworks-studiowatch",
           "url": "https://anim.works/studiowatch/dead-mage/pixel-art-animator/",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -7845,69 +8527,7 @@
         {
           "sourceId": "animworks-studiowatch",
           "url": "https://anim.works/studiowatch/industrial-light-magic/senior-animator-ilm-sydney/",
-          "vuLe": "2026-12-02T00:53:43.498Z"
-        }
-      ]
-    },
-    {
-      "id": "49f353fcb7a4",
-      "titre": "LS Re-checking Posted 2 years ago Animator – Open Application Posted as \"Animator – Open Application | Animateur - candidature libre\" Larian Studios Any/Tous les studios - No reviews yet Games Charac…",
-      "studio": null,
-      "production": null,
-      "lieu": null,
-      "pays": null,
-      "categorie": "autre",
-      "technique": "inconnue",
-      "modeTravail": "inconnu",
-      "residenceExigee": null,
-      "contrat": "inconnu",
-      "niveau": "inconnu",
-      "langue": "fr",
-      "dansPerimetre": true,
-      "aVerifier": true,
-      "dateDebut": null,
-      "dateLimite": null,
-      "datePublication": null,
-      "premiereVue": "2026-11-26T08:50:10.190Z",
-      "extrait": "",
-      "image": "https://anim.works/wp-content/uploads/2026/10/studiowatch-og-v1.png",
-      "probablementExpiree": false,
-      "sources": [
-        {
-          "sourceId": "animworks-studiowatch",
-          "url": "https://anim.works/studiowatch/larian-studios/animator-open-application/",
-          "vuLe": "2026-12-02T00:53:43.498Z"
-        }
-      ]
-    },
-    {
-      "id": "45d709d6e101",
-      "titre": "LS Re-checking Posted 2 years ago Cinematic Artist – Open Application Posted as \"Cinematic Artist – Open Application | Artiste cinématique - candidature libre\" Larian Studios Any/Tous les studios - N…",
-      "studio": null,
-      "production": null,
-      "lieu": null,
-      "pays": null,
-      "categorie": "autre",
-      "technique": "inconnue",
-      "modeTravail": "inconnu",
-      "residenceExigee": null,
-      "contrat": "inconnu",
-      "niveau": "inconnu",
-      "langue": "fr",
-      "dansPerimetre": true,
-      "aVerifier": true,
-      "dateDebut": null,
-      "dateLimite": null,
-      "datePublication": null,
-      "premiereVue": "2026-11-26T08:50:10.190Z",
-      "extrait": "",
-      "image": "https://anim.works/wp-content/uploads/2026/10/studiowatch-og-v1.png",
-      "probablementExpiree": false,
-      "sources": [
-        {
-          "sourceId": "animworks-studiowatch",
-          "url": "https://anim.works/studiowatch/larian-studios/cinematic-artist-open-application/",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -7938,7 +8558,69 @@
         {
           "sourceId": "animworks-studiowatch",
           "url": "https://anim.works/studiowatch/larian-studios/technical-animator-or-rigger-open-application/",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
+        }
+      ]
+    },
+    {
+      "id": "49f353fcb7a4",
+      "titre": "LS Re-checking Posted 2 years ago Animator – Open Application Posted as \"Animator – Open Application | Animateur - candidature libre\" Larian Studios Any/Tous les studios - No reviews yet Games Charac…",
+      "studio": null,
+      "production": null,
+      "lieu": null,
+      "pays": null,
+      "categorie": "autre",
+      "technique": "inconnue",
+      "modeTravail": "inconnu",
+      "residenceExigee": null,
+      "contrat": "inconnu",
+      "niveau": "inconnu",
+      "langue": "fr",
+      "dansPerimetre": true,
+      "aVerifier": true,
+      "dateDebut": null,
+      "dateLimite": null,
+      "datePublication": null,
+      "premiereVue": "2026-11-26T08:50:10.190Z",
+      "extrait": "",
+      "image": "https://anim.works/wp-content/uploads/2026/10/studiowatch-og-v1.png",
+      "probablementExpiree": false,
+      "sources": [
+        {
+          "sourceId": "animworks-studiowatch",
+          "url": "https://anim.works/studiowatch/larian-studios/animator-open-application/",
+          "vuLe": "2026-12-03T01:27:01.302Z"
+        }
+      ]
+    },
+    {
+      "id": "45d709d6e101",
+      "titre": "LS Re-checking Posted 2 years ago Cinematic Artist – Open Application Posted as \"Cinematic Artist – Open Application | Artiste cinématique - candidature libre\" Larian Studios Any/Tous les studios - N…",
+      "studio": null,
+      "production": null,
+      "lieu": null,
+      "pays": null,
+      "categorie": "autre",
+      "technique": "inconnue",
+      "modeTravail": "inconnu",
+      "residenceExigee": null,
+      "contrat": "inconnu",
+      "niveau": "inconnu",
+      "langue": "fr",
+      "dansPerimetre": true,
+      "aVerifier": true,
+      "dateDebut": null,
+      "dateLimite": null,
+      "datePublication": null,
+      "premiereVue": "2026-11-26T08:50:10.190Z",
+      "extrait": "",
+      "image": "https://anim.works/wp-content/uploads/2026/10/studiowatch-og-v1.png",
+      "probablementExpiree": false,
+      "sources": [
+        {
+          "sourceId": "animworks-studiowatch",
+          "url": "https://anim.works/studiowatch/larian-studios/cinematic-artist-open-application/",
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -9803,7 +10485,7 @@
         {
           "sourceId": "ellipse",
           "url": "https://www.ellipseanimation.com/careers/#CREATIVE%20PRODUCER%20%E2%80%93%20ANIME",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -9834,7 +10516,7 @@
         {
           "sourceId": "fortiche",
           "url": "https://forticheprod.com/job-offers/rigging-supervisor-m-f-nb/",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -9865,7 +10547,7 @@
         {
           "sourceId": "superprod",
           "url": "https://careers.werecruit.io/fr/superprod/offres/production-designer-adult-animated-series-899bac",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -9896,7 +10578,7 @@
         {
           "sourceId": "superprod",
           "url": "https://careers.werecruit.io/fr/superprod/offres/chargee-de-production-animation-midsenior-093cec",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -9927,7 +10609,7 @@
         {
           "sourceId": "weworkremotely-design",
           "url": "https://weworkremotely.com/remote-jobs/lightbox-animation-sets-props-concept-artist-internship",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -9958,7 +10640,7 @@
         {
           "sourceId": "weworkremotely-design",
           "url": "https://weworkremotely.com/remote-jobs/lightbox-animation-senior-storyboard-artist",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -9989,7 +10671,7 @@
         {
           "sourceId": "weworkremotely-design",
           "url": "https://weworkremotely.com/remote-jobs/lightbox-animation-sets-props-concept-art-supervisor",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -10020,7 +10702,7 @@
         {
           "sourceId": "weworkremotely-design",
           "url": "https://weworkremotely.com/remote-jobs/lightbox-animation-senior-matte-painter",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -10051,7 +10733,7 @@
         {
           "sourceId": "weworkremotely-design",
           "url": "https://weworkremotely.com/remote-jobs/lightbox-animation-senior-sets-props-model-artist",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -10082,7 +10764,7 @@
         {
           "sourceId": "weworkremotely-design",
           "url": "https://weworkremotely.com/remote-jobs/lightbox-animation-senior-vfx-artist",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -10113,7 +10795,7 @@
         {
           "sourceId": "weworkremotely-design",
           "url": "https://weworkremotely.com/remote-jobs/lightbox-animation-senior-rigger-artist",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -10144,7 +10826,7 @@
         {
           "sourceId": "weworkremotely-design",
           "url": "https://weworkremotely.com/remote-jobs/lightbox-animation-senior-sets-props-surface-artist",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -10175,7 +10857,7 @@
         {
           "sourceId": "weworkremotely-design",
           "url": "https://weworkremotely.com/remote-jobs/lightbox-animation-senior-sets-props-concept-artist",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -10299,7 +10981,7 @@
         {
           "sourceId": "afjv-emploi",
           "url": "https://emploi.afjv.com/emploi-jeux-video/EINF1034-29200",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -10330,7 +11012,7 @@
         {
           "sourceId": "afjv-emploi",
           "url": "https://emploi.afjv.com/emploi-jeux-video/SINF1069-29206",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -10361,7 +11043,7 @@
         {
           "sourceId": "afjv-emploi",
           "url": "https://emploi.afjv.com/emploi-jeux-video/EINF2297-29189",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -10392,7 +11074,7 @@
         {
           "sourceId": "afjv-emploi",
           "url": "https://emploi.afjv.com/emploi-jeux-video/ECOM183-29177",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -10423,7 +11105,7 @@
         {
           "sourceId": "afjv-emploi",
           "url": "https://emploi.afjv.com/emploi-jeux-video/SINF147-29136",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -10454,7 +11136,7 @@
         {
           "sourceId": "jobotropo",
           "url": "https://www.jobotropo.com/jobs#1736",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -10485,7 +11167,7 @@
         {
           "sourceId": "jobotropo",
           "url": "https://www.jobotropo.com/jobs#1735",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -10516,7 +11198,7 @@
         {
           "sourceId": "jobotropo",
           "url": "https://www.jobotropo.com/jobs#1734",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
@@ -10547,7 +11229,7 @@
         {
           "sourceId": "xilam",
           "url": "https://xilam.com/2026/11/05/stage-assistant-e-youtube-reseaux-sociaux/",
-          "vuLe": "2026-12-02T00:53:43.498Z"
+          "vuLe": "2026-12-03T01:27:01.302Z"
         }
       ]
     },
