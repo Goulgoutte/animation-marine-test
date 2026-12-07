@@ -1,6 +1,36 @@
 {
-  "genereLe": "2026-12-07T05:40:35.908Z",
+  "genereLe": "2026-12-07T18:06:17.123Z",
   "productions": [
+    {
+      "id": "b6aa99f7fa85",
+      "titre": "Galaxy Express 999",
+      "format": "long-metrage",
+      "technique": "inconnue",
+      "producteurs": [
+        "Toei Animation"
+      ],
+      "studiosFabrication": [],
+      "paysCoproducteurs": [],
+      "paysDecors": null,
+      "diffuseur": null,
+      "realisateur": null,
+      "statut": "inconnu",
+      "dateDemarrage": null,
+      "villeFabrication": null,
+      "contactRecrutement": null,
+      "extrait": "Premier teaser poster pour le futur nouveau long métrage d'animation de \"Galaxy Express 999\" dont je vous avais déjà parlé l'été d... [English] : First teaser poster for the new \"Galaxy Express 999\" animated movie by Toei Animation (feat. Rintaro).",
+      "image": "https://www.catsuka.com/interf/vignettes_news/big/galaxyexpress999_newfilm_teaserposter.jpg",
+      "premiereVue": "2026-12-07T18:06:17.123Z",
+      "misEnAvant": false,
+      "bonMomentDecor": false,
+      "sources": [
+        {
+          "sourceId": "catsuka",
+          "url": "https://www.catsuka.com/news/2026-12-06/galaxy-express-999-poster-de-mise-en-prod-pour-le-nouveau-film-de-toei-feat--rintaro",
+          "vuLe": "2026-12-07T18:06:17.123Z"
+        }
+      ]
+    },
     {
       "id": "228a2ebc4f3c",
       "titre": "Esper Mami",
@@ -27,7 +57,37 @@
         {
           "sourceId": "catsuka",
           "url": "https://www.catsuka.com/news/2026-12-03/esper-mami-nouvelle-serie-par-madhouse-pour-les-50-ans-du-manga-de-fujiko-f--fujio",
-          "vuLe": "2026-12-07T05:40:35.908Z"
+          "vuLe": "2026-12-07T18:06:17.123Z"
+        }
+      ]
+    },
+    {
+      "id": "955d3a8b5a67",
+      "titre": "Asterix in Britain",
+      "format": "long-metrage",
+      "technique": "inconnue",
+      "producteurs": [
+        "Gaumont Studio"
+      ],
+      "studiosFabrication": [],
+      "paysCoproducteurs": [],
+      "paysDecors": null,
+      "diffuseur": null,
+      "realisateur": null,
+      "statut": "inconnu",
+      "dateDemarrage": null,
+      "villeFabrication": null,
+      "contactRecrutement": null,
+      "extrait": "Après celui d'hier, je fais ici un autre clin d'oeil à la sortie aujourd'hui au cinéma en France du nouveau long métrage d'animati... [English] : A video report from 40 years ago on the production of the animated film \"Asterix in Britain\" (Gaumont Studio, 1986) featuring legendary animator Kristof Serrand.",
+      "image": "https://www.catsuka.com/interf/vignettes_news/big/asterixinbritain_videoreport_serrand.jpg",
+      "premiereVue": "2026-12-03T01:27:01.302Z",
+      "misEnAvant": false,
+      "bonMomentDecor": false,
+      "sources": [
+        {
+          "sourceId": "catsuka",
+          "url": "https://www.catsuka.com/news/2026-12-02/asterix-chez-les-bretons-reportage-avec-kristof-serrand",
+          "vuLe": "2026-12-07T18:06:17.123Z"
         }
       ]
     },
@@ -58,36 +118,6 @@
         {
           "sourceId": "cartoonbrew",
           "url": "https://www.cartoonbrew.com/anime/cartoon-business-french-producers-anime-269937.html",
-          "vuLe": "2026-12-07T05:40:35.908Z"
-        }
-      ]
-    },
-    {
-      "id": "955d3a8b5a67",
-      "titre": "Asterix in Britain",
-      "format": "long-metrage",
-      "technique": "inconnue",
-      "producteurs": [
-        "Gaumont Studio"
-      ],
-      "studiosFabrication": [],
-      "paysCoproducteurs": [],
-      "paysDecors": null,
-      "diffuseur": null,
-      "realisateur": null,
-      "statut": "inconnu",
-      "dateDemarrage": null,
-      "villeFabrication": null,
-      "contactRecrutement": null,
-      "extrait": "Après celui d'hier, je fais ici un autre clin d'oeil à la sortie aujourd'hui au cinéma en France du nouveau long métrage d'animati... [English] : A video report from 40 years ago on the production of the animated film \"Asterix in Britain\" (Gaumont Studio, 1986) featuring legendary animator Kristof Serrand.",
-      "image": "https://www.catsuka.com/interf/vignettes_news/big/asterixinbritain_videoreport_serrand.jpg",
-      "premiereVue": "2026-12-03T01:27:01.302Z",
-      "misEnAvant": false,
-      "bonMomentDecor": false,
-      "sources": [
-        {
-          "sourceId": "catsuka",
-          "url": "https://www.catsuka.com/news/2026-12-02/asterix-chez-les-bretons-reportage-avec-kristof-serrand",
           "vuLe": "2026-12-07T05:40:35.908Z"
         }
       ]
@@ -124,7 +154,7 @@
         {
           "sourceId": "skwigly",
           "url": "https://www.skwigly.co.uk/animation-uk-cartoon-forum/",
-          "vuLe": "2026-12-06T22:19:15.820Z"
+          "vuLe": "2026-12-07T18:06:17.123Z"
         }
       ]
     },
@@ -242,12 +272,12 @@
         {
           "sourceId": "productions-connues",
           "url": "https://www.cnc.fr/professionnels/aides-et-financements/resultats-commissions/aide-aux-techniques-danimation--resultats-de-la-commission-en-2026_2585167",
-          "vuLe": "2026-12-07T05:40:35.908Z"
+          "vuLe": "2026-12-07T18:06:17.123Z"
         },
         {
           "sourceId": "xilam-actus",
           "url": "https://xilam.com/2026/06/22/le-loup-production/",
-          "vuLe": "2026-12-06T15:00:06.904Z"
+          "vuLe": "2026-12-07T18:06:17.123Z"
         },
         {
           "sourceId": "cnc-animation-2026",
@@ -282,7 +312,7 @@
         {
           "sourceId": "productions-connues",
           "url": "https://www.cnc.fr/professionnels/aides-et-financements/resultats-commissions/aide-aux-techniques-danimation--resultats-de-la-commission-en-2026_2585167",
-          "vuLe": "2026-12-07T05:40:35.908Z"
+          "vuLe": "2026-12-07T18:06:17.123Z"
         },
         {
           "sourceId": "cnc-animation-2026",
@@ -317,7 +347,7 @@
         {
           "sourceId": "productions-connues",
           "url": "https://www.cnc.fr/professionnels/aides-et-financements/resultats-commissions/aide-aux-techniques-danimation--resultats-de-la-commission-en-2026_2585167",
-          "vuLe": "2026-12-07T05:40:35.908Z"
+          "vuLe": "2026-12-07T18:06:17.123Z"
         },
         {
           "sourceId": "cnc-animation-2026",
@@ -352,12 +382,12 @@
         {
           "sourceId": "productions-connues",
           "url": "https://xilam.com/2025/10/02/xilam-annonce-la-mise-en-production-de-chickies/",
-          "vuLe": "2026-12-07T05:40:35.908Z"
+          "vuLe": "2026-12-07T18:06:17.123Z"
         },
         {
           "sourceId": "productions-connues",
           "url": "https://xilam.com/media/chickies/",
-          "vuLe": "2026-12-07T05:40:35.908Z"
+          "vuLe": "2026-12-07T18:06:17.123Z"
         }
       ]
     },
@@ -387,7 +417,7 @@
         {
           "sourceId": "productions-connues",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxISVNPWUZYYlVOZUU5UjBOUjhZVEM2Y1ZDaVgzdFd5U3huM3dQVDI0eVFhbHpBUTZzSk0tUWZUa2JYR3B4V2dBa0tZQVcyNm80enhYZm90cFE5MUxwQURKUkNjUDJudnB4Q01PYjAzbkJkRm5faTJiNTZzOERwSzREN1RzODJfeUlPd1ZmWG9R?oc=5",
-          "vuLe": "2026-12-07T05:40:35.908Z"
+          "vuLe": "2026-12-07T18:06:17.123Z"
         }
       ]
     },
@@ -417,7 +447,7 @@
         {
           "sourceId": "productions-connues",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORi1wXzItRWNKOXh1amdnQy12Z1BHaWgzZmJXQTRjRDlIY0U1cWlVT2RMQlE2LXFVcHZCbjRZRk9mbmdiUGV5Qm9Tc1oxUVQ3T0hrNTZ3a1BpY0NmdmFBZDByLUtJU1BGRzRoRWs5SHRldWdDTkdNQmJfT1QxNnczSngxbnhpRDFHeDVwY01qbXdyVk40TnVJdl9CU2RlZHZBWWpqMlptVkVmbmc?oc=5",
-          "vuLe": "2026-12-07T05:40:35.908Z"
+          "vuLe": "2026-12-07T18:06:17.123Z"
         }
       ]
     },
@@ -447,37 +477,7 @@
         {
           "sourceId": "productions-connues",
           "url": "https://www.ellipseanimation.com/careers/",
-          "vuLe": "2026-12-07T05:40:35.908Z"
-        }
-      ]
-    },
-    {
-      "id": "2f65c77d0779",
-      "titre": "CALM: An animated feature based on Cuentos de amor de locura y de muerte",
-      "format": "court",
-      "technique": "inconnue",
-      "producteurs": [
-        "La Mola Studio"
-      ],
-      "studiosFabrication": [],
-      "paysCoproducteurs": [],
-      "paysDecors": null,
-      "diffuseur": null,
-      "realisateur": null,
-      "statut": "developpement",
-      "dateDemarrage": null,
-      "villeFabrication": null,
-      "contactRecrutement": null,
-      "extrait": "La Mola Studio is developing a feature film that brings together different animation techniques and artistic perspectives, with collaborations from Ibero- American studios and the life of Uruguayan writer Horacio Quiroga as its connecting thread. After exploring the universe of Horacio Quiroga in the short film CALM, the Last Tale of Horacio Quiroga, filmmakers Álvaro […] The post CALM: An animat…",
-      "image": "https://www.skwigly.co.uk/wp-content/uploads/2026/11/calm_feat.jpg",
-      "premiereVue": "2026-11-25T17:42:06.599Z",
-      "misEnAvant": false,
-      "bonMomentDecor": false,
-      "sources": [
-        {
-          "sourceId": "skwigly",
-          "url": "https://www.skwigly.co.uk/la-mola-studio-calm/",
-          "vuLe": "2026-12-06T22:19:15.820Z"
+          "vuLe": "2026-12-07T18:06:17.123Z"
         }
       ]
     },
@@ -507,7 +507,7 @@
         {
           "sourceId": "ellipse-actus",
           "url": "https://www.ellipseanimation.com/animal-jack-an-adaptation-in-development-with-tf1/",
-          "vuLe": "2026-12-06T15:00:06.904Z"
+          "vuLe": "2026-12-07T18:06:17.123Z"
         }
       ]
     },
@@ -538,7 +538,7 @@
         {
           "sourceId": "ellipse-actus",
           "url": "https://www.ellipseanimation.com/komodo-no-chill-the-new-kidss-project-from-ellipse-animation-presented-at-cartoon-forum/",
-          "vuLe": "2026-12-06T15:00:06.904Z"
+          "vuLe": "2026-12-07T18:06:17.123Z"
         }
       ]
     },
@@ -568,7 +568,7 @@
         {
           "sourceId": "kavaleer-actus",
           "url": "https://kavaleer.com/adam-king-and-irish-animation-studio-kavaleer-team-up-for-new-series-adam-%e2%9d%a4-adventure/",
-          "vuLe": "2026-12-06T15:00:06.904Z"
+          "vuLe": "2026-12-07T18:06:17.123Z"
         }
       ]
     },
@@ -599,7 +599,37 @@
         {
           "sourceId": "waooh-actus",
           "url": "https://www.waooh.be/bobby_prod_distributor_of_the_year/",
-          "vuLe": "2026-12-06T15:00:06.904Z"
+          "vuLe": "2026-12-07T18:06:17.123Z"
+        }
+      ]
+    },
+    {
+      "id": "2f65c77d0779",
+      "titre": "CALM: An animated feature based on Cuentos de amor de locura y de muerte",
+      "format": "court",
+      "technique": "inconnue",
+      "producteurs": [
+        "La Mola Studio"
+      ],
+      "studiosFabrication": [],
+      "paysCoproducteurs": [],
+      "paysDecors": null,
+      "diffuseur": null,
+      "realisateur": null,
+      "statut": "developpement",
+      "dateDemarrage": null,
+      "villeFabrication": null,
+      "contactRecrutement": null,
+      "extrait": "La Mola Studio is developing a feature film that brings together different animation techniques and artistic perspectives, with collaborations from Ibero- American studios and the life of Uruguayan writer Horacio Quiroga as its connecting thread. After exploring the universe of Horacio Quiroga in the short film CALM, the Last Tale of Horacio Quiroga, filmmakers Álvaro […] The post CALM: An animat…",
+      "image": "https://www.skwigly.co.uk/wp-content/uploads/2026/11/calm_feat.jpg",
+      "premiereVue": "2026-11-25T17:42:06.599Z",
+      "misEnAvant": false,
+      "bonMomentDecor": false,
+      "sources": [
+        {
+          "sourceId": "skwigly",
+          "url": "https://www.skwigly.co.uk/la-mola-studio-calm/",
+          "vuLe": "2026-12-06T22:19:15.820Z"
         }
       ]
     },
@@ -3519,7 +3549,7 @@
         {
           "sourceId": "3dvf-actu",
           "url": "https://3dvf.com/gaussian-splatting-lavenir-du-scan-3d-comprendre-les-bases-et-debuter/",
-          "vuLe": "2026-12-07T05:40:35.908Z"
+          "vuLe": "2026-12-07T18:06:17.123Z"
         }
       ]
     },
