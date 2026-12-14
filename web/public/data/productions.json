@@ -1,6 +1,36 @@
 {
-  "genereLe": "2026-12-14T00:25:09.469Z",
+  "genereLe": "2026-12-14T18:20:00.506Z",
   "productions": [
+    {
+      "id": "9deae09ea5e7",
+      "titre": "Girl meets Rock !",
+      "format": "serie",
+      "technique": "inconnue",
+      "producteurs": [
+        "A-1 Pictures & Psyde"
+      ],
+      "studiosFabrication": [],
+      "paysCoproducteurs": [],
+      "paysDecors": null,
+      "diffuseur": null,
+      "realisateur": null,
+      "statut": "inconnu",
+      "dateDemarrage": null,
+      "villeFabrication": null,
+      "contactRecrutement": null,
+      "extrait": "Le manga \"Girl meets Rock !\" de Kuwahali et Tetsuo Ideuchi va se voir adapté en série animée japonaise aux studios A-1 Pictures et... [English] : \"Girl meets Rock !\" anime series is coming (A-1 Pictures / Psyde Kick). Directed by Takayuki Kikuchi & Tsuyoshi Tobita. Based on the manga by Kuwahali & Tetsuo Ideuchi.",
+      "image": "https://www.catsuka.com/interf/vignettes_news/big/girlmeetsrock_anime.jpg",
+      "premiereVue": "2026-12-14T18:20:00.506Z",
+      "misEnAvant": false,
+      "bonMomentDecor": false,
+      "sources": [
+        {
+          "sourceId": "catsuka",
+          "url": "https://www.catsuka.com/news/2026-12-12/girl-meets-rock-serie-animee-par-a-1-pictures-et-psyde-kick-2027",
+          "vuLe": "2026-12-14T18:20:00.506Z"
+        }
+      ]
+    },
     {
       "id": "b6aa99f7fa85",
       "titre": "Galaxy Express 999",
@@ -154,7 +184,7 @@
         {
           "sourceId": "skwigly",
           "url": "https://www.skwigly.co.uk/animation-uk-cartoon-forum/",
-          "vuLe": "2026-12-14T00:25:09.469Z"
+          "vuLe": "2026-12-14T18:20:00.506Z"
         }
       ]
     },
@@ -272,7 +302,7 @@
         {
           "sourceId": "productions-connues",
           "url": "https://www.cnc.fr/professionnels/aides-et-financements/resultats-commissions/aide-aux-techniques-danimation--resultats-de-la-commission-en-2026_2585167",
-          "vuLe": "2026-12-14T00:25:09.469Z"
+          "vuLe": "2026-12-14T18:20:00.506Z"
         },
         {
           "sourceId": "xilam-actus",
@@ -312,7 +342,7 @@
         {
           "sourceId": "productions-connues",
           "url": "https://www.cnc.fr/professionnels/aides-et-financements/resultats-commissions/aide-aux-techniques-danimation--resultats-de-la-commission-en-2026_2585167",
-          "vuLe": "2026-12-14T00:25:09.469Z"
+          "vuLe": "2026-12-14T18:20:00.506Z"
         },
         {
           "sourceId": "cnc-animation-2026",
@@ -347,7 +377,7 @@
         {
           "sourceId": "productions-connues",
           "url": "https://www.cnc.fr/professionnels/aides-et-financements/resultats-commissions/aide-aux-techniques-danimation--resultats-de-la-commission-en-2026_2585167",
-          "vuLe": "2026-12-14T00:25:09.469Z"
+          "vuLe": "2026-12-14T18:20:00.506Z"
         },
         {
           "sourceId": "cnc-animation-2026",
@@ -382,12 +412,12 @@
         {
           "sourceId": "productions-connues",
           "url": "https://xilam.com/2025/10/02/xilam-annonce-la-mise-en-production-de-chickies/",
-          "vuLe": "2026-12-14T00:25:09.469Z"
+          "vuLe": "2026-12-14T18:20:00.506Z"
         },
         {
           "sourceId": "productions-connues",
           "url": "https://xilam.com/media/chickies/",
-          "vuLe": "2026-12-14T00:25:09.469Z"
+          "vuLe": "2026-12-14T18:20:00.506Z"
         }
       ]
     },
@@ -417,7 +447,7 @@
         {
           "sourceId": "productions-connues",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxISVNPWUZYYlVOZUU5UjBOUjhZVEM2Y1ZDaVgzdFd5U3huM3dQVDI0eVFhbHpBUTZzSk0tUWZUa2JYR3B4V2dBa0tZQVcyNm80enhYZm90cFE5MUxwQURKUkNjUDJudnB4Q01PYjAzbkJkRm5faTJiNTZzOERwSzREN1RzODJfeUlPd1ZmWG9R?oc=5",
-          "vuLe": "2026-12-14T00:25:09.469Z"
+          "vuLe": "2026-12-14T18:20:00.506Z"
         }
       ]
     },
@@ -447,7 +477,7 @@
         {
           "sourceId": "productions-connues",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORi1wXzItRWNKOXh1amdnQy12Z1BHaWgzZmJXQTRjRDlIY0U1cWlVT2RMQlE2LXFVcHZCbjRZRk9mbmdiUGV5Qm9Tc1oxUVQ3T0hrNTZ3a1BpY0NmdmFBZDByLUtJU1BGRzRoRWs5SHRldWdDTkdNQmJfT1QxNnczSngxbnhpRDFHeDVwY01qbXdyVk40TnVJdl9CU2RlZHZBWWpqMlptVkVmbmc?oc=5",
-          "vuLe": "2026-12-14T00:25:09.469Z"
+          "vuLe": "2026-12-14T18:20:00.506Z"
         }
       ]
     },
@@ -477,7 +507,7 @@
         {
           "sourceId": "productions-connues",
           "url": "https://www.ellipseanimation.com/careers/",
-          "vuLe": "2026-12-14T00:25:09.469Z"
+          "vuLe": "2026-12-14T18:20:00.506Z"
         }
       ]
     },
@@ -3549,7 +3579,7 @@
         {
           "sourceId": "3dvf-actu",
           "url": "https://3dvf.com/gaussian-splatting-lavenir-du-scan-3d-comprendre-les-bases-et-debuter/",
-          "vuLe": "2026-12-14T00:25:09.469Z"
+          "vuLe": "2026-12-14T18:20:00.506Z"
         }
       ]
     },
