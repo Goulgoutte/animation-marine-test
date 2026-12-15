@@ -1,6 +1,95 @@
 {
-  "genereLe": "2026-12-14T18:20:00.506Z",
+  "genereLe": "2026-12-15T15:27:22.667Z",
   "productions": [
+    {
+      "id": "73cc33b96ddc",
+      "titre": "Spike",
+      "format": "serie",
+      "technique": "inconnue",
+      "producteurs": [],
+      "studiosFabrication": [],
+      "paysCoproducteurs": [],
+      "paysDecors": null,
+      "diffuseur": null,
+      "realisateur": null,
+      "statut": "financement",
+      "dateDemarrage": null,
+      "villeFabrication": null,
+      "contactRecrutement": null,
+      "extrait": "Dutch children's content company StoryZoo & Friends has picked up animated YouTube series Spike for its channel in Germany. Created by Lithuanian digital entertainment publisher Bored Panda, Spike ...",
+      "image": "https://cdn.c21media.net/wp-content/uploads/2026/12/bored-panda-spike.jpg",
+      "premiereVue": "2026-12-15T15:27:22.667Z",
+      "misEnAvant": false,
+      "bonMomentDecor": true,
+      "sources": [
+        {
+          "sourceId": "c21media",
+          "url": "https://www.c21media.net/news/storyzoo-friends-picks-up-animated-youtube-series-spike-for-germany/",
+          "vuLe": "2026-12-15T15:27:22.667Z"
+        }
+      ]
+    },
+    {
+      "id": "c01cda2030d4",
+      "titre": "S2 of Lana Longbeard sets sail for CBC, Cartoon Network",
+      "format": "serie",
+      "technique": "2D",
+      "producteurs": [
+        "Cartoon Network",
+        "France's Zephyr Animation"
+      ],
+      "studiosFabrication": [],
+      "paysCoproducteurs": [],
+      "paysDecors": null,
+      "diffuseur": null,
+      "realisateur": null,
+      "statut": "financement",
+      "dateDemarrage": null,
+      "villeFabrication": null,
+      "contactRecrutement": null,
+      "extrait": "NEWS BRIEF: Canadian pubcaster CBC and Cartoon Network EMEA have commissioned a second season of 2D animated children's comedy-adventure series Lana Longbeard. Produced by France's Zephyr Animation and...",
+      "image": "https://cdn.c21media.net/wp-content/uploads/2026/12/lana-longbeard.jpg",
+      "premiereVue": "2026-12-15T15:27:22.667Z",
+      "misEnAvant": false,
+      "bonMomentDecor": true,
+      "sources": [
+        {
+          "sourceId": "c21media",
+          "url": "https://www.c21media.net/news/s2-of-lana-longbeard-sets-sail-for-cbc-cartoon-network/",
+          "vuLe": "2026-12-15T15:27:22.667Z"
+        }
+      ]
+    },
+    {
+      "id": "7a29b2486975",
+      "titre": "Sibylline",
+      "format": "long-metrage",
+      "technique": "inconnue",
+      "producteurs": [
+        "Silex Films"
+      ],
+      "studiosFabrication": [],
+      "paysCoproducteurs": [],
+      "paysDecors": null,
+      "diffuseur": null,
+      "realisateur": null,
+      "statut": "developpement",
+      "dateDemarrage": null,
+      "villeFabrication": null,
+      "contactRecrutement": null,
+      "extrait": "Comme chaque année, je pose mon regard sur les projets de long métrages d'animation européens annoncés/sélectionnés pour le festiv... [English] : Catsuka's selection of european animated feature projects to be pitched at Cartoon Movie 2027 festival. - Sixtine Dano to direct \"Sibylline\", a French animated feature film based on her comic book, produced by Silex Films (\"In Waves\"). - Xavier Coste to…",
+      "image": "https://www.catsuka.com/interf/vignettes_news/big/cartoonmovie2027.jpg",
+      "premiereVue": "2026-12-15T15:27:22.667Z",
+      "misEnAvant": false,
+      "bonMomentDecor": false,
+      "sources": [
+        {
+          "sourceId": "catsuka",
+          "url": "https://www.catsuka.com/news/2026-12-15/cartoon-movie-2027-petit-tour-d-horizon",
+          "vuLe": "2026-12-15T15:27:22.667Z"
+        }
+      ]
+    },
     {
       "id": "9deae09ea5e7",
       "titre": "Girl meets Rock !",
@@ -27,7 +116,7 @@
         {
           "sourceId": "catsuka",
           "url": "https://www.catsuka.com/news/2026-12-12/girl-meets-rock-serie-animee-par-a-1-pictures-et-psyde-kick-2027",
-          "vuLe": "2026-12-14T18:20:00.506Z"
+          "vuLe": "2026-12-15T15:27:22.667Z"
         }
       ]
     },
@@ -184,7 +273,7 @@
         {
           "sourceId": "skwigly",
           "url": "https://www.skwigly.co.uk/animation-uk-cartoon-forum/",
-          "vuLe": "2026-12-14T18:20:00.506Z"
+          "vuLe": "2026-12-15T15:27:22.667Z"
         }
       ]
     },
@@ -302,12 +391,12 @@
         {
           "sourceId": "productions-connues",
           "url": "https://www.cnc.fr/professionnels/aides-et-financements/resultats-commissions/aide-aux-techniques-danimation--resultats-de-la-commission-en-2026_2585167",
-          "vuLe": "2026-12-14T18:20:00.506Z"
+          "vuLe": "2026-12-15T15:27:22.667Z"
         },
         {
           "sourceId": "xilam-actus",
           "url": "https://xilam.com/2026/06/22/le-loup-production/",
-          "vuLe": "2026-12-14T00:25:09.469Z"
+          "vuLe": "2026-12-15T15:27:22.667Z"
         },
         {
           "sourceId": "cnc-animation-2026",
@@ -342,7 +431,7 @@
         {
           "sourceId": "productions-connues",
           "url": "https://www.cnc.fr/professionnels/aides-et-financements/resultats-commissions/aide-aux-techniques-danimation--resultats-de-la-commission-en-2026_2585167",
-          "vuLe": "2026-12-14T18:20:00.506Z"
+          "vuLe": "2026-12-15T15:27:22.667Z"
         },
         {
           "sourceId": "cnc-animation-2026",
@@ -377,7 +466,7 @@
         {
           "sourceId": "productions-connues",
           "url": "https://www.cnc.fr/professionnels/aides-et-financements/resultats-commissions/aide-aux-techniques-danimation--resultats-de-la-commission-en-2026_2585167",
-          "vuLe": "2026-12-14T18:20:00.506Z"
+          "vuLe": "2026-12-15T15:27:22.667Z"
         },
         {
           "sourceId": "cnc-animation-2026",
@@ -412,12 +501,12 @@
         {
           "sourceId": "productions-connues",
           "url": "https://xilam.com/2025/10/02/xilam-annonce-la-mise-en-production-de-chickies/",
-          "vuLe": "2026-12-14T18:20:00.506Z"
+          "vuLe": "2026-12-15T15:27:22.667Z"
         },
         {
           "sourceId": "productions-connues",
           "url": "https://xilam.com/media/chickies/",
-          "vuLe": "2026-12-14T18:20:00.506Z"
+          "vuLe": "2026-12-15T15:27:22.667Z"
         }
       ]
     },
@@ -447,7 +536,7 @@
         {
           "sourceId": "productions-connues",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxISVNPWUZYYlVOZUU5UjBOUjhZVEM2Y1ZDaVgzdFd5U3huM3dQVDI0eVFhbHpBUTZzSk0tUWZUa2JYR3B4V2dBa0tZQVcyNm80enhYZm90cFE5MUxwQURKUkNjUDJudnB4Q01PYjAzbkJkRm5faTJiNTZzOERwSzREN1RzODJfeUlPd1ZmWG9R?oc=5",
-          "vuLe": "2026-12-14T18:20:00.506Z"
+          "vuLe": "2026-12-15T15:27:22.667Z"
         }
       ]
     },
@@ -477,7 +566,7 @@
         {
           "sourceId": "productions-connues",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORi1wXzItRWNKOXh1amdnQy12Z1BHaWgzZmJXQTRjRDlIY0U1cWlVT2RMQlE2LXFVcHZCbjRZRk9mbmdiUGV5Qm9Tc1oxUVQ3T0hrNTZ3a1BpY0NmdmFBZDByLUtJU1BGRzRoRWs5SHRldWdDTkdNQmJfT1QxNnczSngxbnhpRDFHeDVwY01qbXdyVk40TnVJdl9CU2RlZHZBWWpqMlptVkVmbmc?oc=5",
-          "vuLe": "2026-12-14T18:20:00.506Z"
+          "vuLe": "2026-12-15T15:27:22.667Z"
         }
       ]
     },
@@ -507,7 +596,7 @@
         {
           "sourceId": "productions-connues",
           "url": "https://www.ellipseanimation.com/careers/",
-          "vuLe": "2026-12-14T18:20:00.506Z"
+          "vuLe": "2026-12-15T15:27:22.667Z"
         }
       ]
     },
@@ -537,7 +626,7 @@
         {
           "sourceId": "ellipse-actus",
           "url": "https://www.ellipseanimation.com/animal-jack-an-adaptation-in-development-with-tf1/",
-          "vuLe": "2026-12-14T00:25:09.469Z"
+          "vuLe": "2026-12-15T15:27:22.667Z"
         }
       ]
     },
@@ -568,7 +657,7 @@
         {
           "sourceId": "ellipse-actus",
           "url": "https://www.ellipseanimation.com/komodo-no-chill-the-new-kidss-project-from-ellipse-animation-presented-at-cartoon-forum/",
-          "vuLe": "2026-12-14T00:25:09.469Z"
+          "vuLe": "2026-12-15T15:27:22.667Z"
         }
       ]
     },
@@ -598,7 +687,7 @@
         {
           "sourceId": "kavaleer-actus",
           "url": "https://kavaleer.com/adam-king-and-irish-animation-studio-kavaleer-team-up-for-new-series-adam-%e2%9d%a4-adventure/",
-          "vuLe": "2026-12-14T00:25:09.469Z"
+          "vuLe": "2026-12-15T15:27:22.667Z"
         }
       ]
     },
@@ -629,7 +718,7 @@
         {
           "sourceId": "waooh-actus",
           "url": "https://www.waooh.be/bobby_prod_distributor_of_the_year/",
-          "vuLe": "2026-12-14T00:25:09.469Z"
+          "vuLe": "2026-12-15T15:27:22.667Z"
         }
       ]
     },
@@ -3579,7 +3668,7 @@
         {
           "sourceId": "3dvf-actu",
           "url": "https://3dvf.com/gaussian-splatting-lavenir-du-scan-3d-comprendre-les-bases-et-debuter/",
-          "vuLe": "2026-12-14T18:20:00.506Z"
+          "vuLe": "2026-12-15T15:27:22.667Z"
         }
       ]
     },
