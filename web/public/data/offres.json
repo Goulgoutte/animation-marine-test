@@ -1,6 +1,37 @@
 {
-  "genereLe": "2026-12-17T17:30:43.964Z",
+  "genereLe": "2026-12-17T21:41:49.609Z",
   "offres": [
+    {
+      "id": "93dbc27fdb65",
+      "titre": "USD Pipeline Technical Director AYON Pipeline Technical Director",
+      "studio": "Dwarf Animation",
+      "production": null,
+      "lieu": null,
+      "pays": null,
+      "categorie": "autre",
+      "technique": "3D",
+      "modeTravail": "inconnu",
+      "residenceExigee": null,
+      "contrat": "inconnu",
+      "niveau": "inconnu",
+      "langue": "inconnue",
+      "dansPerimetre": false,
+      "aVerifier": true,
+      "dateDebut": null,
+      "dateLimite": null,
+      "datePublication": null,
+      "premiereVue": "2026-12-17T21:41:49.609Z",
+      "extrait": "",
+      "image": "https://static.wixstatic.com/media/ff0abc_41166a4278b6454fbcc099bcd263a16d%7Emv2.png/v1/fit/w_2500,h_1330,al_c/ff0abc_41166a4278b6454fbcc099bcd263a16d%7Emv2.png",
+      "probablementExpiree": false,
+      "sources": [
+        {
+          "sourceId": "dwarf",
+          "url": "https://www.dwarfanimation.com/job-2-1-1-1-2-1",
+          "vuLe": "2026-12-17T21:41:49.609Z"
+        }
+      ]
+    },
     {
       "id": "6d0013f46282",
       "titre": "STUDIO WATCH 76 OPEN ROLES 13 NEW THIS WEEK NEWEST: SENIOR CINEMATIC DESIGNER",
