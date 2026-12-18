@@ -1,6 +1,34 @@
 {
-  "genereLe": "2026-12-18T17:15:00.512Z",
+  "genereLe": "2026-12-18T21:29:45.428Z",
   "productions": [
+    {
+      "id": "89f855398515",
+      "titre": "Ray Gunn",
+      "format": "long-metrage",
+      "technique": "inconnue",
+      "producteurs": [],
+      "studiosFabrication": [],
+      "paysCoproducteurs": [],
+      "paysDecors": null,
+      "diffuseur": "Netflix",
+      "realisateur": null,
+      "statut": "inconnu",
+      "dateDemarrage": null,
+      "villeFabrication": null,
+      "contactRecrutement": null,
+      "extrait": "Autre piqûre de rappel : \"Ray Gunn\", le nouveau long métrage d'animation de Brad Bird, est dispo depuis aujourd'hui sur Netflix da... [English] : Brad Bird's new animated feature film \"Ray Gunn\" is now streaming on Netflix worldwide.",
+      "image": "https://www.catsuka.com/interf/vignettes_news/big/raygunn_netflix_released.jpg",
+      "premiereVue": "2026-12-18T21:29:45.428Z",
+      "misEnAvant": false,
+      "bonMomentDecor": false,
+      "sources": [
+        {
+          "sourceId": "catsuka",
+          "url": "https://www.catsuka.com/news/2026-12-18/sortie-de-ray-gunn-aujourd-hui-sur-netflix",
+          "vuLe": "2026-12-18T21:29:45.428Z"
+        }
+      ]
+    },
     {
       "id": "29410876853a",
       "titre": "Paramount Animation Picks Up Kate DiCamillo, Emily Krempholtz Novels",
@@ -27,37 +55,7 @@
         {
           "sourceId": "awn-rss",
           "url": "https://www.awn.com/news/paramount-animation-picks-kate-dicamillo-emily-krempholtz-novels",
-          "vuLe": "2026-12-18T11:51:53.004Z"
-        }
-      ]
-    },
-    {
-      "id": "78704e8efd03",
-      "titre": "Cartoon Network greenlights preschool toon Barbara!",
-      "format": "serie",
-      "technique": "inconnue",
-      "producteurs": [
-        "Cartoon Network"
-      ],
-      "studiosFabrication": [],
-      "paysCoproducteurs": [],
-      "paysDecors": null,
-      "diffuseur": null,
-      "realisateur": null,
-      "statut": "inconnu",
-      "dateDemarrage": null,
-      "villeFabrication": null,
-      "contactRecrutement": null,
-      "extrait": "NEWS BRIEF: Cartoon Network International has given a series order to Barbara!, based on the children’s picture book Barbara Throws a Wobbler by British author and illustrator Nadia Shireen. The ...",
-      "image": "https://cdn.c21media.net/wp-content/uploads/2026/12/barbara.jpg",
-      "premiereVue": "2026-12-17T17:30:43.964Z",
-      "misEnAvant": false,
-      "bonMomentDecor": false,
-      "sources": [
-        {
-          "sourceId": "c21media",
-          "url": "https://www.c21media.net/news/cartoon-network-greenlights-preschool-toon-barbara/",
-          "vuLe": "2026-12-18T11:51:53.004Z"
+          "vuLe": "2026-12-18T21:29:45.428Z"
         }
       ]
     },
@@ -89,6 +87,36 @@
         {
           "sourceId": "catsuka",
           "url": "https://www.catsuka.com/news/2026-12-17/window-between-us-nouveau-long-metrage-de-makoto-shinkai-en-2027",
+          "vuLe": "2026-12-18T21:29:45.428Z"
+        }
+      ]
+    },
+    {
+      "id": "78704e8efd03",
+      "titre": "Cartoon Network greenlights preschool toon Barbara!",
+      "format": "serie",
+      "technique": "inconnue",
+      "producteurs": [
+        "Cartoon Network"
+      ],
+      "studiosFabrication": [],
+      "paysCoproducteurs": [],
+      "paysDecors": null,
+      "diffuseur": null,
+      "realisateur": null,
+      "statut": "inconnu",
+      "dateDemarrage": null,
+      "villeFabrication": null,
+      "contactRecrutement": null,
+      "extrait": "NEWS BRIEF: Cartoon Network International has given a series order to Barbara!, based on the children’s picture book Barbara Throws a Wobbler by British author and illustrator Nadia Shireen. The ...",
+      "image": "https://cdn.c21media.net/wp-content/uploads/2026/12/barbara.jpg",
+      "premiereVue": "2026-12-17T17:30:43.964Z",
+      "misEnAvant": false,
+      "bonMomentDecor": false,
+      "sources": [
+        {
+          "sourceId": "c21media",
+          "url": "https://www.c21media.net/news/cartoon-network-greenlights-preschool-toon-barbara/",
           "vuLe": "2026-12-18T11:51:53.004Z"
         }
       ]
@@ -150,7 +178,7 @@
         {
           "sourceId": "catsuka",
           "url": "https://www.catsuka.com/news/2026-12-15/cartoon-movie-2027-petit-tour-d-horizon",
-          "vuLe": "2026-12-18T11:51:53.004Z"
+          "vuLe": "2026-12-18T21:29:45.428Z"
         }
       ]
     },
@@ -514,7 +542,7 @@
         {
           "sourceId": "productions-connues",
           "url": "https://www.cnc.fr/professionnels/aides-et-financements/resultats-commissions/aide-aux-techniques-danimation--resultats-de-la-commission-en-2026_2585167",
-          "vuLe": "2026-12-18T17:15:00.512Z"
+          "vuLe": "2026-12-18T21:29:45.428Z"
         },
         {
           "sourceId": "xilam-actus",
@@ -554,7 +582,7 @@
         {
           "sourceId": "productions-connues",
           "url": "https://www.cnc.fr/professionnels/aides-et-financements/resultats-commissions/aide-aux-techniques-danimation--resultats-de-la-commission-en-2026_2585167",
-          "vuLe": "2026-12-18T17:15:00.512Z"
+          "vuLe": "2026-12-18T21:29:45.428Z"
         },
         {
           "sourceId": "cnc-animation-2026",
@@ -589,7 +617,7 @@
         {
           "sourceId": "productions-connues",
           "url": "https://www.cnc.fr/professionnels/aides-et-financements/resultats-commissions/aide-aux-techniques-danimation--resultats-de-la-commission-en-2026_2585167",
-          "vuLe": "2026-12-18T17:15:00.512Z"
+          "vuLe": "2026-12-18T21:29:45.428Z"
         },
         {
           "sourceId": "cnc-animation-2026",
@@ -624,12 +652,12 @@
         {
           "sourceId": "productions-connues",
           "url": "https://xilam.com/2025/10/02/xilam-annonce-la-mise-en-production-de-chickies/",
-          "vuLe": "2026-12-18T17:15:00.512Z"
+          "vuLe": "2026-12-18T21:29:45.428Z"
         },
         {
           "sourceId": "productions-connues",
           "url": "https://xilam.com/media/chickies/",
-          "vuLe": "2026-12-18T17:15:00.512Z"
+          "vuLe": "2026-12-18T21:29:45.428Z"
         }
       ]
     },
@@ -659,7 +687,7 @@
         {
           "sourceId": "productions-connues",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxISVNPWUZYYlVOZUU5UjBOUjhZVEM2Y1ZDaVgzdFd5U3huM3dQVDI0eVFhbHpBUTZzSk0tUWZUa2JYR3B4V2dBa0tZQVcyNm80enhYZm90cFE5MUxwQURKUkNjUDJudnB4Q01PYjAzbkJkRm5faTJiNTZzOERwSzREN1RzODJfeUlPd1ZmWG9R?oc=5",
-          "vuLe": "2026-12-18T17:15:00.512Z"
+          "vuLe": "2026-12-18T21:29:45.428Z"
         }
       ]
     },
@@ -689,7 +717,7 @@
         {
           "sourceId": "productions-connues",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORi1wXzItRWNKOXh1amdnQy12Z1BHaWgzZmJXQTRjRDlIY0U1cWlVT2RMQlE2LXFVcHZCbjRZRk9mbmdiUGV5Qm9Tc1oxUVQ3T0hrNTZ3a1BpY0NmdmFBZDByLUtJU1BGRzRoRWs5SHRldWdDTkdNQmJfT1QxNnczSngxbnhpRDFHeDVwY01qbXdyVk40TnVJdl9CU2RlZHZBWWpqMlptVkVmbmc?oc=5",
-          "vuLe": "2026-12-18T17:15:00.512Z"
+          "vuLe": "2026-12-18T21:29:45.428Z"
         }
       ]
     },
@@ -719,7 +747,7 @@
         {
           "sourceId": "productions-connues",
           "url": "https://www.ellipseanimation.com/careers/",
-          "vuLe": "2026-12-18T17:15:00.512Z"
+          "vuLe": "2026-12-18T21:29:45.428Z"
         }
       ]
     },
@@ -3791,7 +3819,7 @@
         {
           "sourceId": "3dvf-actu",
           "url": "https://3dvf.com/gaussian-splatting-lavenir-du-scan-3d-comprendre-les-bases-et-debuter/",
-          "vuLe": "2026-12-18T11:51:53.004Z"
+          "vuLe": "2026-12-18T21:29:45.428Z"
         }
       ]
     },
