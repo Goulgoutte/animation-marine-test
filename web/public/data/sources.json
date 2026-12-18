@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-18T11:51:53.004Z",
+  "genereLe": "2026-12-18T17:15:00.512Z",
   "sources": [
     {
       "id": "2minutes",
@@ -1825,14 +1825,14 @@
       "cojob.fr": 4,
       "deadline.com": 4,
       "candidat.francetravail.fr": 6,
-      "news.google.com": 2,
+      "news.google.com": 4,
       "api.lever.co": 4,
       "jobotropo.com": 4,
       "jobvfx.com": 4,
       "careers.werecruit.io": 4,
       "variety.com": 4,
       "zerply.com": 4,
-      "cnc.fr": 8,
+      "cnc.fr": 12,
       "afca.asso.fr": 2,
       "animationireland.com": 3,
       "animationcareerreview.com": 2,
@@ -1858,8 +1858,14 @@
       "xilam.com": 2
     }
   },
-  "derniereCollecteComplete": "2026-12-18T11:51:53.004Z",
+  "derniereCollecteComplete": "2026-12-18T17:15:00.512Z",
   "historique": [
+    {
+      "date": "2026-12-18T17:15:00.512Z",
+      "requetes": 6,
+      "sources": 0,
+      "sautees": []
+    },
     {
       "date": "2026-12-18T11:51:53.004Z",
       "requetes": 86,
@@ -1912,12 +1918,6 @@
       "date": "2026-12-15T15:27:22.667Z",
       "requetes": 167,
       "sources": 89,
-      "sautees": []
-    },
-    {
-      "date": "2026-12-14T18:20:00.506Z",
-      "requetes": 109,
-      "sources": 49,
       "sautees": []
     }
   ]

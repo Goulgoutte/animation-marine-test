@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-18T11:51:53.004Z",
+  "genereLe": "2026-12-18T17:15:00.512Z",
   "offres": [
     {
       "id": "3825dcba1951",
@@ -10640,7 +10640,7 @@
       "premiereVue": "2026-12-04T14:11:16.071Z",
       "extrait": "",
       "image": null,
-      "probablementExpiree": false,
+      "probablementExpiree": true,
       "sources": [
         {
           "sourceId": "animworks-studiowatch",
@@ -11849,7 +11849,7 @@
       "premiereVue": "2026-12-03T01:27:01.302Z",
       "extrait": "",
       "image": "https://anim.works/wp-content/uploads/aw-studio-logos/epic-games.svg",
-      "probablementExpiree": false,
+      "probablementExpiree": true,
       "sources": [
         {
           "sourceId": "animworks-studiowatch",
@@ -18333,7 +18333,7 @@
       "premiereVue": "2026-11-27T03:26:17.525Z",
       "extrait": "",
       "image": "https://anim.works/wp-content/uploads/aw-studio-logos/cd-projekt-red.png",
-      "probablementExpiree": false,
+      "probablementExpiree": true,
       "sources": [
         {
           "sourceId": "animworks-studiowatch",
