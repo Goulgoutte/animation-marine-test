@@ -1,6 +1,36 @@
 {
-  "genereLe": "2026-12-17T21:41:49.609Z",
+  "genereLe": "2026-12-18T03:33:51.000Z",
   "productions": [
+    {
+      "id": "29410876853a",
+      "titre": "Paramount Animation Picks Up Kate DiCamillo, Emily Krempholtz Novels",
+      "format": "inconnu",
+      "technique": "inconnue",
+      "producteurs": [
+        "Paramount Animation"
+      ],
+      "studiosFabrication": [],
+      "paysCoproducteurs": [],
+      "paysDecors": null,
+      "diffuseur": null,
+      "realisateur": null,
+      "statut": "financement",
+      "dateDemarrage": null,
+      "villeFabrication": null,
+      "contactRecrutement": null,
+      "extrait": "A middle grade tale of a 12-year-old outlaw telling her story from jail and a cozy fantasy about a plant witch who quits working for a dark sorcerer have entered development as animated features.",
+      "image": "https://www.awn.com/sites/default/files/styles/small_featured/public/image/attached/1082094-paramount-dicamillo-krempholtzcovers1280x720.jpg?itok=rU9BWmkV",
+      "premiereVue": "2026-12-18T03:33:51.000Z",
+      "misEnAvant": false,
+      "bonMomentDecor": true,
+      "sources": [
+        {
+          "sourceId": "awn-rss",
+          "url": "https://www.awn.com/news/paramount-animation-picks-kate-dicamillo-emily-krempholtz-novels",
+          "vuLe": "2026-12-18T03:33:51.000Z"
+        }
+      ]
+    },
     {
       "id": "78704e8efd03",
       "titre": "Cartoon Network greenlights preschool toon Barbara!",
@@ -484,7 +514,7 @@
         {
           "sourceId": "productions-connues",
           "url": "https://www.cnc.fr/professionnels/aides-et-financements/resultats-commissions/aide-aux-techniques-danimation--resultats-de-la-commission-en-2026_2585167",
-          "vuLe": "2026-12-17T21:41:49.609Z"
+          "vuLe": "2026-12-18T03:33:51.000Z"
         },
         {
           "sourceId": "xilam-actus",
@@ -524,7 +554,7 @@
         {
           "sourceId": "productions-connues",
           "url": "https://www.cnc.fr/professionnels/aides-et-financements/resultats-commissions/aide-aux-techniques-danimation--resultats-de-la-commission-en-2026_2585167",
-          "vuLe": "2026-12-17T21:41:49.609Z"
+          "vuLe": "2026-12-18T03:33:51.000Z"
         },
         {
           "sourceId": "cnc-animation-2026",
@@ -559,7 +589,7 @@
         {
           "sourceId": "productions-connues",
           "url": "https://www.cnc.fr/professionnels/aides-et-financements/resultats-commissions/aide-aux-techniques-danimation--resultats-de-la-commission-en-2026_2585167",
-          "vuLe": "2026-12-17T21:41:49.609Z"
+          "vuLe": "2026-12-18T03:33:51.000Z"
         },
         {
           "sourceId": "cnc-animation-2026",
@@ -594,12 +624,12 @@
         {
           "sourceId": "productions-connues",
           "url": "https://xilam.com/2025/10/02/xilam-annonce-la-mise-en-production-de-chickies/",
-          "vuLe": "2026-12-17T21:41:49.609Z"
+          "vuLe": "2026-12-18T03:33:51.000Z"
         },
         {
           "sourceId": "productions-connues",
           "url": "https://xilam.com/media/chickies/",
-          "vuLe": "2026-12-17T21:41:49.609Z"
+          "vuLe": "2026-12-18T03:33:51.000Z"
         }
       ]
     },
@@ -629,7 +659,7 @@
         {
           "sourceId": "productions-connues",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxISVNPWUZYYlVOZUU5UjBOUjhZVEM2Y1ZDaVgzdFd5U3huM3dQVDI0eVFhbHpBUTZzSk0tUWZUa2JYR3B4V2dBa0tZQVcyNm80enhYZm90cFE5MUxwQURKUkNjUDJudnB4Q01PYjAzbkJkRm5faTJiNTZzOERwSzREN1RzODJfeUlPd1ZmWG9R?oc=5",
-          "vuLe": "2026-12-17T21:41:49.609Z"
+          "vuLe": "2026-12-18T03:33:51.000Z"
         }
       ]
     },
@@ -659,7 +689,7 @@
         {
           "sourceId": "productions-connues",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORi1wXzItRWNKOXh1amdnQy12Z1BHaWgzZmJXQTRjRDlIY0U1cWlVT2RMQlE2LXFVcHZCbjRZRk9mbmdiUGV5Qm9Tc1oxUVQ3T0hrNTZ3a1BpY0NmdmFBZDByLUtJU1BGRzRoRWs5SHRldWdDTkdNQmJfT1QxNnczSngxbnhpRDFHeDVwY01qbXdyVk40TnVJdl9CU2RlZHZBWWpqMlptVkVmbmc?oc=5",
-          "vuLe": "2026-12-17T21:41:49.609Z"
+          "vuLe": "2026-12-18T03:33:51.000Z"
         }
       ]
     },
@@ -689,7 +719,7 @@
         {
           "sourceId": "productions-connues",
           "url": "https://www.ellipseanimation.com/careers/",
-          "vuLe": "2026-12-17T21:41:49.609Z"
+          "vuLe": "2026-12-18T03:33:51.000Z"
         }
       ]
     },
