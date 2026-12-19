@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-19T20:47:31.795Z",
+  "genereLe": "2026-12-19T23:40:54.933Z",
   "sources": [
     {
       "id": "2minutes",
@@ -1840,7 +1840,7 @@
       "cartoonsaloon.ie": 2,
       "catsuka.com": 6,
       "cineuropa.org": 4,
-      "cnc.fr": 16,
+      "cnc.fr": 20,
       "cojob.fr": 6,
       "deadline.com": 6,
       "dwarfanimation.com": 2,
@@ -1854,7 +1854,7 @@
       "forticheprod.com": 4,
       "fost.studio": 3,
       "candidat.francetravail.fr": 9,
-      "news.google.com": 5,
+      "news.google.com": 7,
       "api.lever.co": 6,
       "indiewire.com": 4,
       "jam-media.com": 2,
@@ -1889,8 +1889,14 @@
       "zerply.com": 6
     }
   },
-  "derniereCollecteComplete": "2026-12-19T20:47:31.795Z",
+  "derniereCollecteComplete": "2026-12-19T23:40:54.933Z",
   "historique": [
+    {
+      "date": "2026-12-19T23:40:54.933Z",
+      "requetes": 6,
+      "sources": 0,
+      "sautees": []
+    },
     {
       "date": "2026-12-19T20:47:31.795Z",
       "requetes": 47,
@@ -1943,12 +1949,6 @@
       "date": "2026-12-17T21:41:49.609Z",
       "requetes": 80,
       "sources": 40,
-      "sautees": []
-    },
-    {
-      "date": "2026-12-17T17:30:43.964Z",
-      "requetes": 90,
-      "sources": 54,
       "sautees": []
     }
   ]
