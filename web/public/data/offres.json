@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-20T11:28:33.456Z",
+  "genereLe": "2026-12-20T16:38:29.985Z",
   "offres": [
     {
       "id": "b60f071f6a68",
@@ -10914,7 +10914,7 @@
       "premiereVue": "2026-12-06T15:00:06.904Z",
       "extrait": "",
       "image": "https://anim.works/wp-content/uploads/2026/10/studiowatch-og-v1.png",
-      "probablementExpiree": false,
+      "probablementExpiree": true,
       "sources": [
         {
           "sourceId": "animworks-studiowatch",
@@ -10945,7 +10945,7 @@
       "premiereVue": "2026-12-06T15:00:06.904Z",
       "extrait": "",
       "image": "https://anim.works/wp-content/uploads/2026/10/studiowatch-og-v1.png",
-      "probablementExpiree": false,
+      "probablementExpiree": true,
       "sources": [
         {
           "sourceId": "animworks-studiowatch",
