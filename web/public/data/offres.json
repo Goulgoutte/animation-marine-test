@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-20T20:58:57.444Z",
+  "genereLe": "2026-12-21T00:16:08.819Z",
   "offres": [
     {
       "id": "63dd9397100b",
@@ -11286,7 +11286,7 @@
       "premiereVue": "2026-12-06T15:00:06.904Z",
       "extrait": "",
       "image": "https://anim.works/wp-content/uploads/2026/10/studiowatch-og-v1.png",
-      "probablementExpiree": false,
+      "probablementExpiree": true,
       "sources": [
         {
           "sourceId": "animworks-studiowatch",
@@ -24274,6 +24274,289 @@
       ]
     },
     {
+      "id": "02d65d21eec3",
+      "titre": "CREATIVE PRODUCER – ANIME",
+      "studio": "Ellipse Animation",
+      "production": null,
+      "lieu": "Paris",
+      "pays": "France",
+      "categorie": "autre",
+      "technique": "2D",
+      "modeTravail": "paris-sur-place",
+      "residenceExigee": null,
+      "contrat": "inconnu",
+      "niveau": "inconnu",
+      "langue": "fr",
+      "dansPerimetre": true,
+      "aVerifier": false,
+      "dateDebut": null,
+      "dateLimite": null,
+      "datePublication": null,
+      "premiereVue": "2026-11-25T17:42:06.599Z",
+      "extrait": "CREATIVE PRODUCER – ANIME Paris learn more and applySEE LESS Ellipse Animation recrute un Producteur Artistique Anime Média-Participations est l’un des principaux acteurs de divertissement européens. Le Groupe compte plus de 60 sociétés dans les domaines de l’édition, de l’audiovisuel, du jeu vidéo, des parcs à thème et des plateformes numériques et rassemble notamment Kana, Vega, ADN, Microïds, ainsi que de nombreuses maisons d’édition et sociétés de production reconnues. Ellipse Animation, label de production d’animation du Groupe, développe et produit depuis plus de vingt ans des séries et…",
+      "image": "https://www.ellipseanimation.com/wp-content/uploads/2022/06/Logo_Dreamland.svg",
+      "probablementExpiree": false,
+      "sources": [
+        {
+          "sourceId": "ellipse",
+          "url": "https://www.ellipseanimation.com/careers/#CREATIVE%20PRODUCER%20%E2%80%93%20ANIME",
+          "vuLe": "2026-12-21T00:16:08.819Z"
+        }
+      ]
+    },
+    {
+      "id": "1ff3d91aa54d",
+      "titre": "Lightbox Animation: Sets&Props Concept Artist Internship",
+      "studio": null,
+      "production": null,
+      "lieu": null,
+      "pays": null,
+      "categorie": "autre",
+      "technique": "3D",
+      "modeTravail": "inconnu",
+      "residenceExigee": null,
+      "contrat": "stage",
+      "niveau": "inconnu",
+      "langue": "en",
+      "dansPerimetre": false,
+      "aVerifier": true,
+      "dateDebut": null,
+      "dateLimite": null,
+      "datePublication": "2026-11-23T17:01:08.000Z",
+      "premiereVue": "2026-11-25T17:42:06.599Z",
+      "extrait": "Headquarters: Córdoba, Andalusia, Spain URL: https://lbox.es Your mission If you are passionate about 3D animated films and want to create magic cinematographic, you can´t let this opportunity go! We are looking for a talented Sets&Props Concept Artist Internship with enthusiasm to join our great team on the exciting new project, Animated Feature TAD 4!! You will be responsible for creating outst…",
+      "image": "https://wwr-pro.s3.amazonaws.com/logos/0171/7019/logo.gif",
+      "probablementExpiree": false,
+      "sources": [
+        {
+          "sourceId": "weworkremotely-design",
+          "url": "https://weworkremotely.com/remote-jobs/lightbox-animation-sets-props-concept-artist-internship",
+          "vuLe": "2026-12-04T22:16:39.303Z"
+        },
+        {
+          "sourceId": "weworkremotely-design",
+          "url": "https://weworkremotely.com/remote-jobs/lightbox-animation-sets-props-concept-artist-internship?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+          "vuLe": "2026-12-21T00:16:08.819Z"
+        }
+      ]
+    },
+    {
+      "id": "60cd670c1af6",
+      "titre": "Lightbox Animation: Senior Storyboard Artist",
+      "studio": null,
+      "production": null,
+      "lieu": null,
+      "pays": null,
+      "categorie": "autre",
+      "technique": "3D",
+      "modeTravail": "inconnu",
+      "residenceExigee": null,
+      "contrat": "inconnu",
+      "niveau": "senior",
+      "langue": "en",
+      "dansPerimetre": false,
+      "aVerifier": true,
+      "dateDebut": null,
+      "dateLimite": null,
+      "datePublication": "2026-11-22T17:00:52.000Z",
+      "premiereVue": "2026-11-25T17:42:06.599Z",
+      "extrait": "Headquarters: Córdoba, Andalusia, Spain URL: https://lbox.es Your mission If you are passionate about 3D animated films and want to create magic cinematographic, you can´t let this opportunity go! We are looking for a talented ​Senior Storyboard Artist with enthusiasm to join our great team on the exciting new project, Animated Feature TAD 4!! ​You will be responsible for drawing a scene-by-scene…",
+      "image": "https://wwr-pro.s3.amazonaws.com/logos/0171/7019/logo.gif",
+      "probablementExpiree": false,
+      "sources": [
+        {
+          "sourceId": "weworkremotely-design",
+          "url": "https://weworkremotely.com/remote-jobs/lightbox-animation-senior-storyboard-artist",
+          "vuLe": "2026-12-04T22:16:39.303Z"
+        },
+        {
+          "sourceId": "weworkremotely-design",
+          "url": "https://weworkremotely.com/remote-jobs/lightbox-animation-senior-storyboard-artist?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+          "vuLe": "2026-12-21T00:16:08.819Z"
+        }
+      ]
+    },
+    {
+      "id": "bdb42f456b00",
+      "titre": "Lightbox Animation: Sets&Props Concept Art Supervisor",
+      "studio": null,
+      "production": null,
+      "lieu": null,
+      "pays": null,
+      "categorie": "autre",
+      "technique": "3D",
+      "modeTravail": "inconnu",
+      "residenceExigee": null,
+      "contrat": "inconnu",
+      "niveau": "lead",
+      "langue": "en",
+      "dansPerimetre": false,
+      "aVerifier": true,
+      "dateDebut": null,
+      "dateLimite": null,
+      "datePublication": "2026-11-22T17:00:50.000Z",
+      "premiereVue": "2026-11-25T17:42:06.599Z",
+      "extrait": "Headquarters: Córdoba, Andalusia, Spain URL: https://lbox.es Your mission If you are passionate about 3D animated films and want to create magic cinematographic, you can´t let this opportunity go! We are looking for a talented ​Sets&Props Concept Art Supervisor with enthusiasm to join our great team on the exciting new project, Animated Feature TAD 4!! ​You will be responsible for leading the Art…",
+      "image": "https://wwr-pro.s3.amazonaws.com/logos/0171/7019/logo.gif",
+      "probablementExpiree": false,
+      "sources": [
+        {
+          "sourceId": "weworkremotely-design",
+          "url": "https://weworkremotely.com/remote-jobs/lightbox-animation-sets-props-concept-art-supervisor",
+          "vuLe": "2026-12-04T22:16:39.303Z"
+        },
+        {
+          "sourceId": "weworkremotely-design",
+          "url": "https://weworkremotely.com/remote-jobs/lightbox-animation-sets-props-concept-art-supervisor?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+          "vuLe": "2026-12-21T00:16:08.819Z"
+        }
+      ]
+    },
+    {
+      "id": "134a4ed00faf",
+      "titre": "Lightbox Animation: Senior Matte Painter",
+      "studio": null,
+      "production": null,
+      "lieu": null,
+      "pays": null,
+      "categorie": "decor",
+      "technique": "3D",
+      "modeTravail": "inconnu",
+      "residenceExigee": null,
+      "contrat": "inconnu",
+      "niveau": "senior",
+      "langue": "en",
+      "dansPerimetre": false,
+      "aVerifier": true,
+      "dateDebut": null,
+      "dateLimite": null,
+      "datePublication": "2026-11-22T17:00:47.000Z",
+      "premiereVue": "2026-11-25T17:42:06.599Z",
+      "extrait": "Headquarters: Córdoba, Andalusia, Spain URL: https://lbox.es Your mission If you are passionate about 3D animated films and want to create magic cinematographic, you can´t let this opportunity go! We are looking for a talented Senior Matte Painter​ with enthusiasm to join our great team on the exciting new project, Animated Feature TAD 4!! ​You will be responsible for creating photo realistic ele…",
+      "image": "https://wwr-pro.s3.amazonaws.com/logos/0171/7019/logo.gif",
+      "probablementExpiree": false,
+      "sources": [
+        {
+          "sourceId": "weworkremotely-design",
+          "url": "https://weworkremotely.com/remote-jobs/lightbox-animation-senior-matte-painter",
+          "vuLe": "2026-12-04T22:16:39.303Z"
+        },
+        {
+          "sourceId": "weworkremotely-design",
+          "url": "https://weworkremotely.com/remote-jobs/lightbox-animation-senior-matte-painter?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+          "vuLe": "2026-12-21T00:16:08.819Z"
+        }
+      ]
+    },
+    {
+      "id": "6f0dbf31a70e",
+      "titre": "Lightbox Animation: Senior Sets&Props Model Artist",
+      "studio": null,
+      "production": null,
+      "lieu": null,
+      "pays": null,
+      "categorie": "autre",
+      "technique": "3D",
+      "modeTravail": "inconnu",
+      "residenceExigee": null,
+      "contrat": "inconnu",
+      "niveau": "senior",
+      "langue": "en",
+      "dansPerimetre": false,
+      "aVerifier": true,
+      "dateDebut": null,
+      "dateLimite": null,
+      "datePublication": "2026-11-21T17:00:44.000Z",
+      "premiereVue": "2026-11-25T17:42:06.599Z",
+      "extrait": "Headquarters: Córdoba, Andalusia, Spain URL: https://lbox.es Your mission If you are passionate about 3D animated films and want to create magic cinematographic, you can´t let this opportunity go! We are looking for a talented ​Senior Sets&Props Model Artist with enthusiasm to join our great team on the exciting new project, Animated Feature TAD 4!! ​You will be an essential part of our artistic …",
+      "image": "https://wwr-pro.s3.amazonaws.com/logos/0171/7019/logo.gif",
+      "probablementExpiree": false,
+      "sources": [
+        {
+          "sourceId": "weworkremotely-design",
+          "url": "https://weworkremotely.com/remote-jobs/lightbox-animation-senior-sets-props-model-artist",
+          "vuLe": "2026-12-04T22:16:39.303Z"
+        },
+        {
+          "sourceId": "weworkremotely-design",
+          "url": "https://weworkremotely.com/remote-jobs/lightbox-animation-senior-sets-props-model-artist?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+          "vuLe": "2026-12-21T00:16:08.819Z"
+        }
+      ]
+    },
+    {
+      "id": "e3ff52e26eff",
+      "titre": "Lightbox Animation: Senior VFX Artist",
+      "studio": null,
+      "production": null,
+      "lieu": null,
+      "pays": null,
+      "categorie": "autre",
+      "technique": "3D",
+      "modeTravail": "inconnu",
+      "residenceExigee": null,
+      "contrat": "inconnu",
+      "niveau": "senior",
+      "langue": "en",
+      "dansPerimetre": false,
+      "aVerifier": true,
+      "dateDebut": null,
+      "dateLimite": null,
+      "datePublication": "2026-11-21T17:00:41.000Z",
+      "premiereVue": "2026-11-25T17:42:06.599Z",
+      "extrait": "Headquarters: Córdoba, Andalusia, Spain URL: https://lbox.es Your mission If you are passionate about 3D animated films and want to create magic cinematographic, you can´t let this opportunity go! We are looking for a talented Senior ​VFX Artist with enthusiasm to join our great team on the exciting new project, Animated Feature TAD 4!! ​You will be responsible for designing, creating and simulat…",
+      "image": "https://wwr-pro.s3.amazonaws.com/logos/0171/7019/logo.gif",
+      "probablementExpiree": false,
+      "sources": [
+        {
+          "sourceId": "weworkremotely-design",
+          "url": "https://weworkremotely.com/remote-jobs/lightbox-animation-senior-vfx-artist",
+          "vuLe": "2026-12-04T22:16:39.303Z"
+        },
+        {
+          "sourceId": "weworkremotely-design",
+          "url": "https://weworkremotely.com/remote-jobs/lightbox-animation-senior-vfx-artist?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+          "vuLe": "2026-12-21T00:16:08.819Z"
+        }
+      ]
+    },
+    {
+      "id": "c48c5ad6c7ab",
+      "titre": "Lightbox Animation: Senior Rigger Artist",
+      "studio": null,
+      "production": null,
+      "lieu": null,
+      "pays": null,
+      "categorie": "autre",
+      "technique": "3D",
+      "modeTravail": "inconnu",
+      "residenceExigee": null,
+      "contrat": "inconnu",
+      "niveau": "senior",
+      "langue": "en",
+      "dansPerimetre": false,
+      "aVerifier": true,
+      "dateDebut": null,
+      "dateLimite": null,
+      "datePublication": "2026-11-21T17:00:39.000Z",
+      "premiereVue": "2026-11-25T17:42:06.599Z",
+      "extrait": "Headquarters: Córdoba, Andalusia, Spain URL: https://lbox.es Your mission If you are passionate about 3D animated films and want to create magic cinematographic, you can´t let this opportunity go! We are looking for a talented ​Senior Rigger Artist with enthusiasm to join our great team on the exciting new project, Animated Feature TAD 4!! ​You will be responsible for ​creating and maintain anima…",
+      "image": "https://wwr-pro.s3.amazonaws.com/logos/0171/7019/logo.gif",
+      "probablementExpiree": false,
+      "sources": [
+        {
+          "sourceId": "weworkremotely-design",
+          "url": "https://weworkremotely.com/remote-jobs/lightbox-animation-senior-rigger-artist",
+          "vuLe": "2026-12-04T22:16:39.303Z"
+        },
+        {
+          "sourceId": "weworkremotely-design",
+          "url": "https://weworkremotely.com/remote-jobs/lightbox-animation-senior-rigger-artist?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+          "vuLe": "2026-12-21T00:16:08.819Z"
+        }
+      ]
+    },
+    {
       "id": "a9fd818b99b6",
       "titre": "Production Designer, Adult Animated Series",
       "studio": "Superprod",
@@ -24332,289 +24615,6 @@
           "sourceId": "superprod",
           "url": "https://careers.werecruit.io/fr/superprod/offres/chargee-de-production-animation-midsenior-093cec",
           "vuLe": "2026-12-20T20:58:57.444Z"
-        }
-      ]
-    },
-    {
-      "id": "02d65d21eec3",
-      "titre": "CREATIVE PRODUCER – ANIME",
-      "studio": "Ellipse Animation",
-      "production": null,
-      "lieu": "Paris",
-      "pays": "France",
-      "categorie": "autre",
-      "technique": "2D",
-      "modeTravail": "paris-sur-place",
-      "residenceExigee": null,
-      "contrat": "inconnu",
-      "niveau": "inconnu",
-      "langue": "fr",
-      "dansPerimetre": true,
-      "aVerifier": false,
-      "dateDebut": null,
-      "dateLimite": null,
-      "datePublication": null,
-      "premiereVue": "2026-11-25T17:42:06.599Z",
-      "extrait": "CREATIVE PRODUCER – ANIME Paris learn more and applySEE LESS Ellipse Animation recrute un Producteur Artistique Anime Média-Participations est l’un des principaux acteurs de divertissement européens. Le Groupe compte plus de 60 sociétés dans les domaines de l’édition, de l’audiovisuel, du jeu vidéo, des parcs à thème et des plateformes numériques et rassemble notamment Kana, Vega, ADN, Microïds, ainsi que de nombreuses maisons d’édition et sociétés de production reconnues. Ellipse Animation, label de production d’animation du Groupe, développe et produit depuis plus de vingt ans des séries et…",
-      "image": "https://www.ellipseanimation.com/wp-content/uploads/2022/06/Logo_Dreamland.svg",
-      "probablementExpiree": false,
-      "sources": [
-        {
-          "sourceId": "ellipse",
-          "url": "https://www.ellipseanimation.com/careers/#CREATIVE%20PRODUCER%20%E2%80%93%20ANIME",
-          "vuLe": "2026-12-20T11:28:33.456Z"
-        }
-      ]
-    },
-    {
-      "id": "1ff3d91aa54d",
-      "titre": "Lightbox Animation: Sets&Props Concept Artist Internship",
-      "studio": null,
-      "production": null,
-      "lieu": null,
-      "pays": null,
-      "categorie": "autre",
-      "technique": "3D",
-      "modeTravail": "inconnu",
-      "residenceExigee": null,
-      "contrat": "stage",
-      "niveau": "inconnu",
-      "langue": "en",
-      "dansPerimetre": false,
-      "aVerifier": true,
-      "dateDebut": null,
-      "dateLimite": null,
-      "datePublication": "2026-11-23T17:01:08.000Z",
-      "premiereVue": "2026-11-25T17:42:06.599Z",
-      "extrait": "Headquarters: Córdoba, Andalusia, Spain URL: https://lbox.es Your mission If you are passionate about 3D animated films and want to create magic cinematographic, you can´t let this opportunity go! We are looking for a talented Sets&Props Concept Artist Internship with enthusiasm to join our great team on the exciting new project, Animated Feature TAD 4!! You will be responsible for creating outst…",
-      "image": "https://wwr-pro.s3.amazonaws.com/logos/0171/7019/logo.gif",
-      "probablementExpiree": false,
-      "sources": [
-        {
-          "sourceId": "weworkremotely-design",
-          "url": "https://weworkremotely.com/remote-jobs/lightbox-animation-sets-props-concept-artist-internship",
-          "vuLe": "2026-12-04T22:16:39.303Z"
-        },
-        {
-          "sourceId": "weworkremotely-design",
-          "url": "https://weworkremotely.com/remote-jobs/lightbox-animation-sets-props-concept-artist-internship?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-          "vuLe": "2026-12-20T11:28:33.456Z"
-        }
-      ]
-    },
-    {
-      "id": "60cd670c1af6",
-      "titre": "Lightbox Animation: Senior Storyboard Artist",
-      "studio": null,
-      "production": null,
-      "lieu": null,
-      "pays": null,
-      "categorie": "autre",
-      "technique": "3D",
-      "modeTravail": "inconnu",
-      "residenceExigee": null,
-      "contrat": "inconnu",
-      "niveau": "senior",
-      "langue": "en",
-      "dansPerimetre": false,
-      "aVerifier": true,
-      "dateDebut": null,
-      "dateLimite": null,
-      "datePublication": "2026-11-22T17:00:52.000Z",
-      "premiereVue": "2026-11-25T17:42:06.599Z",
-      "extrait": "Headquarters: Córdoba, Andalusia, Spain URL: https://lbox.es Your mission If you are passionate about 3D animated films and want to create magic cinematographic, you can´t let this opportunity go! We are looking for a talented ​Senior Storyboard Artist with enthusiasm to join our great team on the exciting new project, Animated Feature TAD 4!! ​You will be responsible for drawing a scene-by-scene…",
-      "image": "https://wwr-pro.s3.amazonaws.com/logos/0171/7019/logo.gif",
-      "probablementExpiree": false,
-      "sources": [
-        {
-          "sourceId": "weworkremotely-design",
-          "url": "https://weworkremotely.com/remote-jobs/lightbox-animation-senior-storyboard-artist",
-          "vuLe": "2026-12-04T22:16:39.303Z"
-        },
-        {
-          "sourceId": "weworkremotely-design",
-          "url": "https://weworkremotely.com/remote-jobs/lightbox-animation-senior-storyboard-artist?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-          "vuLe": "2026-12-20T11:28:33.456Z"
-        }
-      ]
-    },
-    {
-      "id": "bdb42f456b00",
-      "titre": "Lightbox Animation: Sets&Props Concept Art Supervisor",
-      "studio": null,
-      "production": null,
-      "lieu": null,
-      "pays": null,
-      "categorie": "autre",
-      "technique": "3D",
-      "modeTravail": "inconnu",
-      "residenceExigee": null,
-      "contrat": "inconnu",
-      "niveau": "lead",
-      "langue": "en",
-      "dansPerimetre": false,
-      "aVerifier": true,
-      "dateDebut": null,
-      "dateLimite": null,
-      "datePublication": "2026-11-22T17:00:50.000Z",
-      "premiereVue": "2026-11-25T17:42:06.599Z",
-      "extrait": "Headquarters: Córdoba, Andalusia, Spain URL: https://lbox.es Your mission If you are passionate about 3D animated films and want to create magic cinematographic, you can´t let this opportunity go! We are looking for a talented ​Sets&Props Concept Art Supervisor with enthusiasm to join our great team on the exciting new project, Animated Feature TAD 4!! ​You will be responsible for leading the Art…",
-      "image": "https://wwr-pro.s3.amazonaws.com/logos/0171/7019/logo.gif",
-      "probablementExpiree": false,
-      "sources": [
-        {
-          "sourceId": "weworkremotely-design",
-          "url": "https://weworkremotely.com/remote-jobs/lightbox-animation-sets-props-concept-art-supervisor",
-          "vuLe": "2026-12-04T22:16:39.303Z"
-        },
-        {
-          "sourceId": "weworkremotely-design",
-          "url": "https://weworkremotely.com/remote-jobs/lightbox-animation-sets-props-concept-art-supervisor?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-          "vuLe": "2026-12-20T11:28:33.456Z"
-        }
-      ]
-    },
-    {
-      "id": "134a4ed00faf",
-      "titre": "Lightbox Animation: Senior Matte Painter",
-      "studio": null,
-      "production": null,
-      "lieu": null,
-      "pays": null,
-      "categorie": "decor",
-      "technique": "3D",
-      "modeTravail": "inconnu",
-      "residenceExigee": null,
-      "contrat": "inconnu",
-      "niveau": "senior",
-      "langue": "en",
-      "dansPerimetre": false,
-      "aVerifier": true,
-      "dateDebut": null,
-      "dateLimite": null,
-      "datePublication": "2026-11-22T17:00:47.000Z",
-      "premiereVue": "2026-11-25T17:42:06.599Z",
-      "extrait": "Headquarters: Córdoba, Andalusia, Spain URL: https://lbox.es Your mission If you are passionate about 3D animated films and want to create magic cinematographic, you can´t let this opportunity go! We are looking for a talented Senior Matte Painter​ with enthusiasm to join our great team on the exciting new project, Animated Feature TAD 4!! ​You will be responsible for creating photo realistic ele…",
-      "image": "https://wwr-pro.s3.amazonaws.com/logos/0171/7019/logo.gif",
-      "probablementExpiree": false,
-      "sources": [
-        {
-          "sourceId": "weworkremotely-design",
-          "url": "https://weworkremotely.com/remote-jobs/lightbox-animation-senior-matte-painter",
-          "vuLe": "2026-12-04T22:16:39.303Z"
-        },
-        {
-          "sourceId": "weworkremotely-design",
-          "url": "https://weworkremotely.com/remote-jobs/lightbox-animation-senior-matte-painter?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-          "vuLe": "2026-12-20T11:28:33.456Z"
-        }
-      ]
-    },
-    {
-      "id": "6f0dbf31a70e",
-      "titre": "Lightbox Animation: Senior Sets&Props Model Artist",
-      "studio": null,
-      "production": null,
-      "lieu": null,
-      "pays": null,
-      "categorie": "autre",
-      "technique": "3D",
-      "modeTravail": "inconnu",
-      "residenceExigee": null,
-      "contrat": "inconnu",
-      "niveau": "senior",
-      "langue": "en",
-      "dansPerimetre": false,
-      "aVerifier": true,
-      "dateDebut": null,
-      "dateLimite": null,
-      "datePublication": "2026-11-21T17:00:44.000Z",
-      "premiereVue": "2026-11-25T17:42:06.599Z",
-      "extrait": "Headquarters: Córdoba, Andalusia, Spain URL: https://lbox.es Your mission If you are passionate about 3D animated films and want to create magic cinematographic, you can´t let this opportunity go! We are looking for a talented ​Senior Sets&Props Model Artist with enthusiasm to join our great team on the exciting new project, Animated Feature TAD 4!! ​You will be an essential part of our artistic …",
-      "image": "https://wwr-pro.s3.amazonaws.com/logos/0171/7019/logo.gif",
-      "probablementExpiree": false,
-      "sources": [
-        {
-          "sourceId": "weworkremotely-design",
-          "url": "https://weworkremotely.com/remote-jobs/lightbox-animation-senior-sets-props-model-artist",
-          "vuLe": "2026-12-04T22:16:39.303Z"
-        },
-        {
-          "sourceId": "weworkremotely-design",
-          "url": "https://weworkremotely.com/remote-jobs/lightbox-animation-senior-sets-props-model-artist?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-          "vuLe": "2026-12-20T11:28:33.456Z"
-        }
-      ]
-    },
-    {
-      "id": "e3ff52e26eff",
-      "titre": "Lightbox Animation: Senior VFX Artist",
-      "studio": null,
-      "production": null,
-      "lieu": null,
-      "pays": null,
-      "categorie": "autre",
-      "technique": "3D",
-      "modeTravail": "inconnu",
-      "residenceExigee": null,
-      "contrat": "inconnu",
-      "niveau": "senior",
-      "langue": "en",
-      "dansPerimetre": false,
-      "aVerifier": true,
-      "dateDebut": null,
-      "dateLimite": null,
-      "datePublication": "2026-11-21T17:00:41.000Z",
-      "premiereVue": "2026-11-25T17:42:06.599Z",
-      "extrait": "Headquarters: Córdoba, Andalusia, Spain URL: https://lbox.es Your mission If you are passionate about 3D animated films and want to create magic cinematographic, you can´t let this opportunity go! We are looking for a talented Senior ​VFX Artist with enthusiasm to join our great team on the exciting new project, Animated Feature TAD 4!! ​You will be responsible for designing, creating and simulat…",
-      "image": "https://wwr-pro.s3.amazonaws.com/logos/0171/7019/logo.gif",
-      "probablementExpiree": false,
-      "sources": [
-        {
-          "sourceId": "weworkremotely-design",
-          "url": "https://weworkremotely.com/remote-jobs/lightbox-animation-senior-vfx-artist",
-          "vuLe": "2026-12-04T22:16:39.303Z"
-        },
-        {
-          "sourceId": "weworkremotely-design",
-          "url": "https://weworkremotely.com/remote-jobs/lightbox-animation-senior-vfx-artist?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-          "vuLe": "2026-12-20T11:28:33.456Z"
-        }
-      ]
-    },
-    {
-      "id": "c48c5ad6c7ab",
-      "titre": "Lightbox Animation: Senior Rigger Artist",
-      "studio": null,
-      "production": null,
-      "lieu": null,
-      "pays": null,
-      "categorie": "autre",
-      "technique": "3D",
-      "modeTravail": "inconnu",
-      "residenceExigee": null,
-      "contrat": "inconnu",
-      "niveau": "senior",
-      "langue": "en",
-      "dansPerimetre": false,
-      "aVerifier": true,
-      "dateDebut": null,
-      "dateLimite": null,
-      "datePublication": "2026-11-21T17:00:39.000Z",
-      "premiereVue": "2026-11-25T17:42:06.599Z",
-      "extrait": "Headquarters: Córdoba, Andalusia, Spain URL: https://lbox.es Your mission If you are passionate about 3D animated films and want to create magic cinematographic, you can´t let this opportunity go! We are looking for a talented ​Senior Rigger Artist with enthusiasm to join our great team on the exciting new project, Animated Feature TAD 4!! ​You will be responsible for ​creating and maintain anima…",
-      "image": "https://wwr-pro.s3.amazonaws.com/logos/0171/7019/logo.gif",
-      "probablementExpiree": false,
-      "sources": [
-        {
-          "sourceId": "weworkremotely-design",
-          "url": "https://weworkremotely.com/remote-jobs/lightbox-animation-senior-rigger-artist",
-          "vuLe": "2026-12-04T22:16:39.303Z"
-        },
-        {
-          "sourceId": "weworkremotely-design",
-          "url": "https://weworkremotely.com/remote-jobs/lightbox-animation-senior-rigger-artist?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-          "vuLe": "2026-12-20T11:28:33.456Z"
         }
       ]
     },
@@ -24815,6 +24815,37 @@
       ]
     },
     {
+      "id": "9f096b2d664e",
+      "titre": "Stage Assistant.e YouTube & Réseaux sociaux",
+      "studio": "Xilam",
+      "production": null,
+      "lieu": null,
+      "pays": null,
+      "categorie": "autre",
+      "technique": "2D",
+      "modeTravail": "inconnu",
+      "residenceExigee": null,
+      "contrat": "stage",
+      "niveau": "inconnu",
+      "langue": "inconnue",
+      "dansPerimetre": true,
+      "aVerifier": true,
+      "dateDebut": null,
+      "dateLimite": null,
+      "datePublication": "2026-11-05T16:03:06.000Z",
+      "premiereVue": "2026-11-25T16:36:07.911Z",
+      "extrait": "",
+      "image": "https://xilam.com/wp-content/uploads/2017/10/favicon.png",
+      "probablementExpiree": false,
+      "sources": [
+        {
+          "sourceId": "xilam",
+          "url": "https://xilam.com/2026/11/05/stage-assistant-e-youtube-reseaux-sociaux/",
+          "vuLe": "2026-12-21T00:16:08.819Z"
+        }
+      ]
+    },
+    {
       "id": "1f4d6f2df13e",
       "titre": "Illustrator",
       "studio": null,
@@ -24966,37 +24997,6 @@
           "sourceId": "afjv-emploi",
           "url": "https://emploi.afjv.com/emploi-jeux-video/SINF147-29136",
           "vuLe": "2026-12-20T20:58:57.444Z"
-        }
-      ]
-    },
-    {
-      "id": "9f096b2d664e",
-      "titre": "Stage Assistant.e YouTube & Réseaux sociaux",
-      "studio": "Xilam",
-      "production": null,
-      "lieu": null,
-      "pays": null,
-      "categorie": "autre",
-      "technique": "2D",
-      "modeTravail": "inconnu",
-      "residenceExigee": null,
-      "contrat": "stage",
-      "niveau": "inconnu",
-      "langue": "inconnue",
-      "dansPerimetre": true,
-      "aVerifier": true,
-      "dateDebut": null,
-      "dateLimite": null,
-      "datePublication": "2026-11-05T16:03:06.000Z",
-      "premiereVue": "2026-11-25T16:36:07.911Z",
-      "extrait": "",
-      "image": "https://xilam.com/wp-content/uploads/2017/10/favicon.png",
-      "probablementExpiree": false,
-      "sources": [
-        {
-          "sourceId": "xilam",
-          "url": "https://xilam.com/2026/11/05/stage-assistant-e-youtube-reseaux-sociaux/",
-          "vuLe": "2026-12-20T11:28:33.456Z"
         }
       ]
     },
