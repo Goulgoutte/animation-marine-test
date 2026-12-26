@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-26T17:13:46.934Z",
+  "genereLe": "2026-12-26T21:17:10.868Z",
   "offres": [
     {
       "id": "712e06112e15",
@@ -10413,7 +10413,7 @@
       "premiereVue": "2026-12-12T17:38:07.349Z",
       "extrait": "",
       "image": "https://anim.works/wp-content/uploads/aw-studio-logos/ubisoft.svg",
-      "probablementExpiree": false,
+      "probablementExpiree": true,
       "sources": [
         {
           "sourceId": "animworks-studiowatch",
@@ -10444,7 +10444,7 @@
       "premiereVue": "2026-12-12T17:38:07.349Z",
       "extrait": "",
       "image": "https://anim.works/wp-content/uploads/2026/10/studiowatch-og-v1.png",
-      "probablementExpiree": false,
+      "probablementExpiree": true,
       "sources": [
         {
           "sourceId": "animworks-studiowatch",
@@ -10475,7 +10475,7 @@
       "premiereVue": "2026-12-12T17:38:07.349Z",
       "extrait": "",
       "image": "https://anim.works/wp-content/uploads/2026/10/studiowatch-og-v1.png",
-      "probablementExpiree": false,
+      "probablementExpiree": true,
       "sources": [
         {
           "sourceId": "animworks-studiowatch",
@@ -22063,7 +22063,7 @@
       "premiereVue": "2026-11-28T19:26:29.928Z",
       "extrait": "",
       "image": "https://anim.works/wp-content/uploads/2026/10/studiowatch-og-v1.png",
-      "probablementExpiree": false,
+      "probablementExpiree": true,
       "sources": [
         {
           "sourceId": "animworks-studiowatch",
@@ -22931,7 +22931,7 @@
       "premiereVue": "2026-11-28T00:56:21.682Z",
       "extrait": "",
       "image": "https://anim.works/wp-content/uploads/2026/10/studiowatch-og-v1.png",
-      "probablementExpiree": false,
+      "probablementExpiree": true,
       "sources": [
         {
           "sourceId": "animworks-studiowatch",
@@ -22962,7 +22962,7 @@
       "premiereVue": "2026-11-28T00:56:21.682Z",
       "extrait": "",
       "image": "https://anim.works/wp-content/uploads/2026/10/studiowatch-og-v1.png",
-      "probablementExpiree": false,
+      "probablementExpiree": true,
       "sources": [
         {
           "sourceId": "animworks-studiowatch",
@@ -22993,7 +22993,7 @@
       "premiereVue": "2026-11-28T00:56:21.682Z",
       "extrait": "",
       "image": "https://anim.works/wp-content/uploads/2026/10/studiowatch-og-v1.png",
-      "probablementExpiree": false,
+      "probablementExpiree": true,
       "sources": [
         {
           "sourceId": "animworks-studiowatch",
@@ -23024,7 +23024,7 @@
       "premiereVue": "2026-11-28T00:56:21.682Z",
       "extrait": "",
       "image": "https://anim.works/wp-content/uploads/2026/10/studiowatch-og-v1.png",
-      "probablementExpiree": false,
+      "probablementExpiree": true,
       "sources": [
         {
           "sourceId": "animworks-studiowatch",
@@ -23055,7 +23055,7 @@
       "premiereVue": "2026-11-28T00:56:21.682Z",
       "extrait": "",
       "image": "https://anim.works/wp-content/uploads/2026/10/studiowatch-og-v1.png",
-      "probablementExpiree": false,
+      "probablementExpiree": true,
       "sources": [
         {
           "sourceId": "animworks-studiowatch",
@@ -28726,6 +28726,37 @@
       ]
     },
     {
+      "id": "9f096b2d664e",
+      "titre": "Stage Assistant.e YouTube & Réseaux sociaux",
+      "studio": "Xilam",
+      "production": null,
+      "lieu": null,
+      "pays": null,
+      "categorie": "autre",
+      "technique": "2D",
+      "modeTravail": "inconnu",
+      "residenceExigee": null,
+      "contrat": "stage",
+      "niveau": "inconnu",
+      "langue": "inconnue",
+      "dansPerimetre": true,
+      "aVerifier": true,
+      "dateDebut": null,
+      "dateLimite": null,
+      "datePublication": "2026-11-05T16:03:06.000Z",
+      "premiereVue": "2026-11-25T16:36:07.911Z",
+      "extrait": "",
+      "image": "https://xilam.com/wp-content/uploads/2017/10/favicon.png",
+      "probablementExpiree": false,
+      "sources": [
+        {
+          "sourceId": "xilam",
+          "url": "https://xilam.com/2026/11/05/stage-assistant-e-youtube-reseaux-sociaux/",
+          "vuLe": "2026-12-26T21:17:10.868Z"
+        }
+      ]
+    },
+    {
       "id": "1f4d6f2df13e",
       "titre": "Illustrator",
       "studio": null,
@@ -28877,37 +28908,6 @@
           "sourceId": "afjv-emploi",
           "url": "https://emploi.afjv.com/emploi-jeux-video/SINF147-29136",
           "vuLe": "2026-12-26T17:13:46.934Z"
-        }
-      ]
-    },
-    {
-      "id": "9f096b2d664e",
-      "titre": "Stage Assistant.e YouTube & Réseaux sociaux",
-      "studio": "Xilam",
-      "production": null,
-      "lieu": null,
-      "pays": null,
-      "categorie": "autre",
-      "technique": "2D",
-      "modeTravail": "inconnu",
-      "residenceExigee": null,
-      "contrat": "stage",
-      "niveau": "inconnu",
-      "langue": "inconnue",
-      "dansPerimetre": true,
-      "aVerifier": true,
-      "dateDebut": null,
-      "dateLimite": null,
-      "datePublication": "2026-11-05T16:03:06.000Z",
-      "premiereVue": "2026-11-25T16:36:07.911Z",
-      "extrait": "",
-      "image": "https://xilam.com/wp-content/uploads/2017/10/favicon.png",
-      "probablementExpiree": false,
-      "sources": [
-        {
-          "sourceId": "xilam",
-          "url": "https://xilam.com/2026/11/05/stage-assistant-e-youtube-reseaux-sociaux/",
-          "vuLe": "2026-12-26T09:19:00.603Z"
         }
       ]
     },
